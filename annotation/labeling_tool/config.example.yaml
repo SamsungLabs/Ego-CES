@@ -1,0 +1,28 @@
+# Example configuration for the Ego-CES labeling tool
+# Usage: python -m annotation.labeling_tool.app --config config.example.yaml
+
+# Path to the proposal/annotation JSONL file to inspect and edit.
+jsonl: /path/to/proposals.jsonl
+
+# Default base directory that relative video_path values resolve against
+# when no matching entry exists in dataset_roots.
+base_dir: /path/to/videos
+
+# Optional per-dataset root directories.
+dataset_roots:
+  hd_epic: /path/to/datasets/hd_epic
+  egolife: /path/to/datasets/egolife
+  nymeria: /path/to/datasets/nymeria
+
+# Optional git-backed directory for working annotations (default: <jsonl_stem>.annotations).
+# annotations_dir: /path/to/annotations_workdir
+
+host: 127.0.0.1
+port: 8000
+
+# Optional low-resolution proxy serving via ffmpeg.
+lowres:
+  enabled: false
+  min_side: 480
+  root: /path/to/lowres_cache
+  threads: 4

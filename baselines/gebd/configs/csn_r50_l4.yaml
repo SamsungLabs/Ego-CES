@@ -1,0 +1,25 @@
+# Matches script/test/EfficientGEBD-CSN(R50)-L2L3L4.sh overrides on top of
+# the upstream config-files/baseline.yaml defaults.
+MODEL:
+  NAME: 'BaseModel'
+  BACKBONE:
+    NAME: 'csn_r50'
+  SYNC_BN: True
+  DIMENSION: 512
+  K: 8
+  NUM_TSLICE: 10
+  HEAD_CHOICE: [3]
+  LOSS_WEIGHT: [1]
+  NUM_BLOCKS: 3
+  RESNET_TYPE: 1
+  FPN_START_IDX: 1
+  CAT_PREV: True
+  IS_BASIC: False
+INPUT:
+  END_TO_END: True
+  SEQUENCE_LENGTH: 100
+  RESOLUTION: 224
+  ARGUMENT: False
+TEST:
+  THRESHOLD: 0.35
+  DYNAMIC: False

@@ -223,3 +223,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Personal dataset download links (signed URLs; never commit or share)
+*download_urls*.json

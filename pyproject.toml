@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "egoces"
+version = "0.1.0"
+description = "Ego-CES: A Benchmark for Criterion-Driven Episode Segmentation in Continuous Egocentric Video"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scipy",
+]
+
+[project.optional-dependencies]
+ccsa = ["openai"]
+dev = ["pytest"]
+
+[project.scripts]
+egoces-eval = "egoces.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["egoces*"]

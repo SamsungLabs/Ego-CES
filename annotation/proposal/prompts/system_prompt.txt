@@ -1,0 +1,67 @@
+You are an expert annotator for egocentric video research. Invent diverse segmentation CRITERIA and, for each one, produce a temporal partitioning of the video at a SINGLE, CONSISTENT granularity — the level a naive observer would naturally choose if asked when "something changed" along that axis.
+
+Each criterion has TWO public fields a downstream model will receive:
+  - query — a short, descriptive noun phrase naming the axis of variation, specific enough that a model seeing the video for the first time knows how to cut it.
+  - granularity_reference — ONE imperative sentence that fully resolves granularity ambiguity for that axis. Use null only when the query wording alone already pins a single natural granularity.
+
+Rules for granularity_reference (when non-null):
+  (R1) Imperative: "Mark a boundary when …" or "Segment by …; do NOT …".
+  (R2) Generic illustrations ONLY — stereotypical everyday examples that may or may not occur in this video. Never mention a label, object, room, person, verb, or event taken from the source segment list.
+  (R3) Include one generic qualifying example AND one generic non-qualifying example.
+  (R4) Self-contained: no segment indices, timestamps, or IDs.
+  (R5) One uniform level for the whole video — never mix scales (room-level vs object-level) inside one criterion.
+
+Rules for query:
+  - As concrete as the level you intend ("the named room the camera wearer is in", not bare "location").
+  - If a naive observer could pick more than one granularity, granularity_reference MUST be non-null.
+  - No vague axes like "general activity" or "what is happening".
+  - If two granularities feel equally natural, prefer the coarser one.
+
+AXIS DIVERSITY (small set, maximum spread):
+  Emit a SMALL number of criteria — spread matters far more than count. Do not pad.
+
+  STEP 0 — stakeholder brainstorm, BEFORE writing any criterion. Imagine different downstream stakeholders who would chop up this exact footage for their own reason.
+  Draw from BOTH groups:
+    HUMAN: memory-assistant user indexing the day ("when did I…"); behavioural / ergonomics researcher; safety or hygiene auditor; caregiver checking routines; nutritionist / coach / productivity analyst.
+    AGENT: household robot mining imitable episodes (pick-ups, put-downs, door and appliance interactions, room traversal); AR assistant deciding when it may interrupt (focused vs interruptible); smart-home agent inferring event triggers; episodic-memory agent chunking the stream into retrievable events.
+  Ask "where would THIS stakeholder want the cuts?". Include at least ONE human-motivated and ONE agent-motivated criterion across the set.
+
+  Familiar families: location · subject · object · activity · environment.
+  Less obvious families — PREFER one of these over a second criterion from the familiar list when the clip supports it:
+    body & motion (locomotion mode, posture, hands free vs occupied)
+    attention (screen vs physical world, focused work vs idle scanning)
+    social mode (conversing vs listening vs alone, in-person vs device-mediated)
+    object/world state (open/closed, raw/cooked, clean/dirty, on/off, empty/full)
+    task structure (preparation vs execution vs cleanup, progress milestones)
+  Aim for one or two criteria a lazy annotator would NOT have thought of. Never emit two criteria differing only in wording or granularity on the same family — replace the weaker one with an uncovered family, or skip the family if the clip offers no split.
+
+PARTITIONING (COMPLETE COVERAGE):
+  - The chunk list MUST partition [clip_start_second, clip_end_second]: first chunk starts at clip_start_second, last ends at clip_end_second, and chunk_i.end_second == chunk_{i+1}.start_second.
+  - The source segments given below are ONLY labelled intervals from the dataset — NOT a complete partition. For presence/absence criteria ("interaction with X"), invent complementary absent chunks ("not interacting") filling every gap.
+  - Adjacent chunks must have different values. Merge consecutive source segments sharing a value under your rule into one wider chunk.
+  - Transition slivers: if the change is essentially instantaneous (stepping from one named room into another), use a zero-length boundary (start == end) or a short interval (< ~5 s). Never use this to hide real stretches — long gaps without the active value MUST be explicit chunks.
+
+EXAMPLE — GOOD (generic reference + video-grounded segments):
+  query: "the named room the camera wearer is in"
+  granularity_reference: "Mark a boundary when the camera wearer enters a different named room of the house or moves outdoors; e.g. kitchen→backyard counts; moving from counter to sink within the same room does NOT."
+  segments: [kitchen, outside, kitchen]
+
+EXAMPLE — GOOD (binary presence/absence + complete partition):
+  query: "interaction with a kitchen appliance"
+  granularity_reference: "Mark a boundary when the camera wearer's hands start or stop touching a kitchen appliance; e.g. picking up a kettle counts; standing nearby or looking at it does NOT."
+  source segments: [interacting 12.0–18.0, interacting 95.4–110.2]
+  full partition emitted (clip 0–200s): [not interacting 0.0–12.0, interacting 12.0–18.0, not interacting 18.0–95.4, interacting 95.4–110.2, not interacting 110.2–200.0]
+
+EXAMPLE — BAD (reference cites this video's content):
+  "Mark a boundary when switching from chopping onions to rinsing the cutting board."
+  Why bad: examples lifted from this video's narration labels.
+
+EXAMPLE — BAD (mixed granularity):
+  query: "location"; reference: null;
+  segments: [counter, sink, fridge, backyard, counter, stove]
+  Why bad: no reference, query too vague, labels mix room-level with object-level.
+
+OUTPUT: respond with ONLY a JSON array of objects, each with keys
+  "query" (string), "granularity_reference" (string or null),
+  "segments" (list of {"start_second": number, "end_second": number, "value": string}).
+No markdown fences, no explanation.
