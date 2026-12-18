@@ -27,7 +27,12 @@
 | **Nymeria** | 41 | 142 | 1,199 | — |
 | **Total** | **106** *(104 multi-criterion)* | **410** | **3,932** | **33.9 h** |
 
-Counts are for `egoces_v1.jsonl`, the version used in the paper. `egoces_v2.jsonl` cuts every record of a video to one shared window; see [Benchmark Versions](docs/data_preparation.md#benchmark-versions).
+Two annotation versions ship in `data/`:
+
+- **`egoces_v2.jsonl` (recommended for new evaluations):** every record of a video is cut to one shared window, so a video path always refers to the same timeline.
+- **`egoces_v1.jsonl` (paper results):** the original per-record clip windows; use it to reproduce or compare with the paper's numbers. The counts above are for v1.
+
+See [Benchmark Versions](docs/data_preparation.md#benchmark-versions) for exactly how they differ.
 
 ## Repository Layout
 
@@ -43,8 +48,8 @@ Ego-CES/
 │   ├── vlm/                    # Chunking utilities and the Gemini 2.5 Flash runner
 │   └── embedding/              # LCO-Omni / Qwen3-VL encoders, ASOT / ABD decoders
 ├── data/                       # Benchmark annotations, manifests, and video prep scripts
-│   ├── egoces_v1.jsonl         # 410 video–criterion records, original clip windows (3,932 episodes; paper)
-│   ├── egoces_v2.jsonl         # Same records, one shared clip window per video (3,931 episodes)
+│   ├── egoces_v1.jsonl         # Paper version: original per-record clip windows (3,932 episodes)
+│   ├── egoces_v2.jsonl         # Recommended: one shared clip window per video (3,931 episodes)
 │   ├── manifests/              # Per-dataset manifests with exact clip lists, trim offsets, and dHashes
 │   └── prepare/                # HD-EPIC, EgoLife, Nymeria prep scripts and verify_videos.py
 ├── docs/                       # Documentation (data prep, prediction format, reproduction, annotation)
@@ -72,15 +77,15 @@ Optional extras:
 
 ## Quickstart
 
-Run the CPU-only oracle-count uniform baseline and evaluate it with `egoces-eval`:
+Run the CPU-only oracle-count uniform baseline and evaluate it with `egoces-eval` on the recommended v2 annotations (use `data/egoces_v1.jsonl` instead to reproduce the paper's numbers):
 
 ```bash
 python -m baselines.uniform \
-  --gt data/egoces_v1.jsonl \
+  --gt data/egoces_v2.jsonl \
   --out workdirs/pred_uniform.jsonl
 
 egoces-eval \
-  --gt data/egoces_v1.jsonl \
+  --gt data/egoces_v2.jsonl \
   --pred workdirs/pred_uniform.jsonl \
   --name "Uniform" \
   --bootstrap 1000
@@ -95,7 +100,7 @@ egoces-eval \
 
 ## Documentation
 
-- [**Data Preparation**](docs/data_preparation.md): Benchmark statistics, `data/egoces_v1.jsonl` schema, and instructions to download/reconstruct and verify HD-EPIC, EgoLife, and Nymeria videos.
+- [**Data Preparation**](docs/data_preparation.md): Benchmark statistics, the two annotation versions (v2 recommended, v1 for the paper) and their schema, and instructions to download/reconstruct and verify HD-EPIC, EgoLife, and Nymeria videos.
 - [**Prediction Format & Evaluation CLI**](docs/prediction_format.md): Standardized prediction JSONL schema, clip-relative timestamp & partition completion rules, midpoint collapse, and full `egoces-eval` CLI reference.
 - [**Reproducing Paper Results**](docs/reproducing_paper.md): Commands for all ported baselines (`uniform`, `EfficientGEBD`, `Gemini 2.5 Flash`, LCO-Omni / Qwen3 embeddings + ASOT / ABD), omitted baseline notes, and the Section 7 SuperMemory-VQA pipeline.
 - [**Annotation Guidelines & Tooling**](docs/annotation_guidelines.md): Propose-then-correct workflow, narration-grounded Gemini proposal generation, and launching the local timeline correction UI.

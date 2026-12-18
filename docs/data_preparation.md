@@ -1,6 +1,6 @@
 # Data Preparation
 
-This guide describes the **Ego-CES** benchmark release, the annotation schema in [`data/egoces_v1.jsonl`](../data/egoces_v1.jsonl), and step-by-step instructions to download, reconstruct, and verify all continuous egocentric videos using [`data/manifests/`](../data/manifests/) and [`data/prepare/`](../data/prepare/).
+This guide describes the **Ego-CES** benchmark release, the two annotation versions ([`data/egoces_v2.jsonl`](../data/egoces_v2.jsonl), recommended, and [`data/egoces_v1.jsonl`](../data/egoces_v1.jsonl), the paper's) and their schema, and step-by-step instructions to download, reconstruct, and verify all continuous egocentric videos using [`data/manifests/`](../data/manifests/) and [`data/prepare/`](../data/prepare/).
 
 ## Benchmark Overview
 
@@ -13,23 +13,34 @@ Ego-CES comprises **410 human-verified video–criterion records** across **106 
 | **Nymeria** | 41 | 142 | 1,199 | Trimmed continuous RGB sequences ([Project Aria Nymeria](https://www.projectaria.com/datasets/nymeria/)) |
 | **Total** | **106** | **410** | **3,932** | **33.9 hours** |
 
-Counts are for `egoces_v1.jsonl`.
+Counts are for `egoces_v1.jsonl` (paper). `egoces_v2.jsonl` has 3,931 episodes (HD-EPIC 1,099); see [Benchmark Versions](#benchmark-versions).
 
 ## Benchmark Versions
 
-Two versions of the annotations ship in `data/`. They contain the same 410 records and the same labels; they differ only in how each record's clip is cut from its source video.
+Two versions of the annotations ship in `data/`:
 
-| File | Clip windows | Clips for CSS / NCAS | Episodes | Use it for |
-|---|---|---:|---:|---|
-| `egoces_v1.jsonl` | Each record keeps the window it was annotated on. Records of one video can be cut differently (re-cut clips). | 117 (625 criterion pairs) | 3,932 | Reproducing the paper's numbers. |
-| `egoces_v2.jsonl` | All records of one video share one window: the overlap `[max(start), min(end)]` of their original windows. Segments are shifted and trimmed onto it. | 106 (654 criterion pairs) | 3,931 | New work. A video path always means the same footage. |
+- **`egoces_v1.jsonl` reproduces the paper.** All numbers in the paper were computed on it. Use it only to compare with or reproduce the paper's tables.
+- **`egoces_v2.jsonl` is recommended for new evaluations.** It is easier to use correctly: every record of a video is cut to the same window, so a `video_path` always refers to the same footage and the same timeline.
 
-In v1, two records with the same `video_path` may start at different `clip_start_second` values, so their clip-relative timestamps are not comparable. `egoces-eval` handles this by pairing criteria for CSS and NCAS only within one `(video_path, clip_start_second)` clip, but your own tooling has to do the same. v2 removes this pitfall. Scores on v2 differ slightly from the paper: CSS and NCAS pair all criteria of a video, and one trailing HD-EPIC episode (record `003f49ee`) falls outside the shared window.
+Both versions use the same 410 records, criteria, labels and source videos (the same prepared videos and manifests serve both). They differ only in where each record's clip starts and ends.
 
+| | `egoces_v1.jsonl` (paper) | `egoces_v2.jsonl` (recommended) |
+|---|---|---|
+| Clip window | The window each record was annotated on. Records of one video can be cut differently. | One shared window per video: the overlap `[max(start), min(end)]` of its records' v1 windows. |
+| Records whose window differs from v1 | — | 49 records in 25 videos; trimmed by 0.8 s (median) and at most 43.3 s |
+| Same `video_path` ⇒ same timeline? | **No**: 11 videos have records with different `clip_start_second` | Yes |
+| Clips for CSS / NCAS | 117 (625 criterion pairs) | 106 (654 criterion pairs) |
+| Episodes | 3,932 (HD-EPIC 1,100) | 3,931 (HD-EPIC 1,099); the last episode of record `003f49ee` falls outside the shared window |
+| Segment fields | `label`, `start_second`, `end_second` | Same, plus `start_frame` / `end_frame` |
+| Scores | Match the paper | Not directly comparable with the paper (different clips, criterion pairs and episodes) |
 
-## Annotation Schema (`data/egoces_v1.jsonl`)
+**Why v2 is easier.** In v1, two records with the same `video_path` can start at different `clip_start_second` values, so their clip-relative timestamps are not comparable. A method that segments a video once and reuses the result for every criterion of that video, or code that groups records by `video_path`, silently misaligns them. `egoces-eval` avoids this by pairing criteria for CSS and NCAS only within one `(video_path, clip_start_second)` clip, but your own tooling has to do the same. In v2 that cannot happen.
 
-Each line in [`data/egoces_v1.jsonl`](../data/egoces_v1.jsonl) is a JSON object with **11 public top-level keys**:
+Predictions are clip-relative (`0.0` is the record's `clip_start_second`; see [prediction_format.md](prediction_format.md)), so a prediction file is valid for one version only. Score it against the GT file it was produced from.
+
+## Annotation Schema
+
+Each line in [`data/egoces_v2.jsonl`](../data/egoces_v2.jsonl) and [`data/egoces_v1.jsonl`](../data/egoces_v1.jsonl) is a JSON object with **11 public top-level keys**:
 
 | Field | Type | Description |
 |---|---|---|

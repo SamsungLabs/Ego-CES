@@ -59,7 +59,7 @@ A list of `[start_second, end_second]` intervals in **clip-relative seconds**:
 ### 1. Clip-Relative Timestamps
 
 All timestamps in prediction JSONL files (`start_second`, `end_second`, `boundary_seconds`, `boundary_chunk_seconds`) MUST be **clip-relative**:
-- `0.0` is the start of the evaluated clip (`clip_start_second` of that record). In `data/egoces_v1.jsonl`, records of the same video can have different `clip_start_second` values.
+- `0.0` is the start of the evaluated clip (`clip_start_second` of that record). In `data/egoces_v1.jsonl` (paper), records of the same video can have different `clip_start_second` values; in `data/egoces_v2.jsonl` (recommended) all records of a video share one window.
 - The evaluation window `[T0, T1]` is defined by `evaluation_window(gt)` (from `clip_window(gt)[0]` to `annotated_extent(gt.segments)`).
 
 ### 2. Partition Completion (`eps = 5.0 s`)
@@ -81,14 +81,14 @@ When `load_pred_jsonl(..., gt_records=gt)` loads `segments`-based predictions (d
 After installing the package (`pip install -e .`), `egoces-eval` (equivalent to `python -m egoces.cli`) evaluates a prediction JSONL against a ground-truth JSONL:
 
 ```bash
-egoces-eval --gt data/egoces_v1.jsonl --pred workdirs/pred_uniform.jsonl --name "Uniform"
+egoces-eval --gt data/egoces_v2.jsonl --pred workdirs/pred_uniform.jsonl --name "Uniform"
 ```
 
 ### All CLI Flags
 
 | Flag | Default | Description |
 |---|---|---|
-| `--gt <path>` | *(required)* | Path to ground-truth JSONL (`data/egoces_v1.jsonl`). |
+| `--gt <path>` | *(required)* | Path to ground-truth JSONL: `data/egoces_v2.jsonl` (recommended) or `data/egoces_v1.jsonl` (paper). Score predictions against the version they were produced from. |
 | `--pred <path>` | *(required)* | Path to prediction JSONL. |
 | `--name <str>` | `None` (uses `--pred`) | Method display name in printed report and LaTeX row. |
 | `--matcher {hungarian,greedy}` | `hungarian` | One-to-one boundary matcher (`hungarian` = maximum-cardinality minimum-distance assignment via `scipy.optimize.linear_sum_assignment`). |
@@ -121,4 +121,4 @@ egoces-eval --gt data/egoces_v1.jsonl --pred workdirs/pred_uniform.jsonl --name 
 - **Count Error (`|K_hat - K*|`) & Over-segmentation Rate (`Over-seg`):** Mean absolute boundary-count error and fraction of records with $\hat{K} > K^*$.
 - **Criterion Sensitivity (`CSS` / `CSS* (GT)`):** Mean pairwise episode-local normalized OSPA distance between predictions for different criteria on the same video clip (`CSS*` reports the ground-truth sensitivity ceiling).
 - **Normalized Criterion Alignment (`NCAS`):** Normalized ratio of OSPA alignment margins over ground-truth criterion separation across multi-criterion clips (Eq. 6).
-- **Criterion-Conditioned State Accuracy (`CCSA`):** Overlap-weighted label accuracy scored in $\{0, 0.5, 1\}$ by the locked `gpt-5-mini` rubric judge when `--ccsa` is enabled.
+- **Criterion-Conditioned State Accuracy (`CCSA`):** Overlap-weighted label accuracy scored in $\{0, 0.5, 1\}$ by the locked `gpt-5-mini` rubric judge when `--ccsa` is enabled. If overlapping predicted segments cover a ground-truth episode more than once, that episode is normalized by the covered time instead of its duration, so its score stays in $[0, 1]$. This changes one Table 1 value: Qwen3.6-35B-A3B scores 0.399 (paper: 0.403); every other row is unchanged at three decimals.

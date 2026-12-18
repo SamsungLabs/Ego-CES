@@ -2,7 +2,7 @@
 
 This guide provides the exact verified commands to evaluate predictions, run all ported baselines, and reproduce the Section 7 SuperMemory-VQA downstream episodic-memory experiments.
 
-> **Benchmark version:** The paper's numbers use `data/egoces_v1.jsonl` (original clip windows), which every command below reads. `data/egoces_v2.jsonl` cuts all records of a video to one shared window and gives slightly different scores; see [Benchmark Versions](data_preparation.md#benchmark-versions).
+> **Benchmark version:** The paper's numbers use `data/egoces_v1.jsonl` (original per-record clip windows), so every command below reads v1. For new evaluations we recommend `data/egoces_v2.jsonl`, which cuts all records of a video to one shared window; its scores are not directly comparable with the paper. See [Benchmark Versions](data_preparation.md#benchmark-versions).
 
 > **Prerequisite:** Install the core package (`pip install -e .`) and prepare the benchmark videos following [`docs/data_preparation.md`](data_preparation.md). All baselines use **query-only** inputs (`query` field only; `granularity_reference` is never provided by default).
 

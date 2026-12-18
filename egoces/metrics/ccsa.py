@@ -298,11 +298,15 @@ def compute_ccsa(
             if dur <= 0:
                 continue
             acc = 0.0
+            covered = 0.0
             for pa, pb, pl in psegs:
                 ov = _overlap((ea, eb), (pa, pb))
                 if ov > 0.0:
                     acc += ov * judge.score(crit, pl, el, alts)
-            episode_scores.append(acc / dur)
+                    covered += ov
+            # Overlapping predicted segments can cover an episode more than once;
+            # normalize by the covered time in that case so the score stays in [0, 1].
+            episode_scores.append(acc / max(dur, covered))
         if episode_scores:
             per_record.append(sum(episode_scores) / len(episode_scores))
         else:
