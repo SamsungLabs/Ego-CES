@@ -1,0 +1,2346 @@
+{
+  "dataset": "nymeria",
+  "source": "https://www.projectaria.com/datasets/nymeria/",
+  "notes": "Nymeria sequences trimmed with ffmpeg stream copy (-ss cut_start_second -to cut_end_second -c copy -avoid_negative_ts make_zero) so keyframes and timestamps align identically with data/egoces_v1.jsonl.",
+  "num_videos": 41,
+  "num_records": 142,
+  "videos": [
+    {
+      "video_id": "20230801_s0_aimee_davis_act2_y9aj6r",
+      "video_path": "20230801_s0_aimee_davis_act2_y9aj6r/20230801_s0_aimee_davis_act2_y9aj6r_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27741,
+      "clip_start_second": 0.0,
+      "clip_end_second": 924.452065,
+      "duration_seconds": 924.7,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230801_s0_aimee_davis_act2_y9aj6r",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27741,
+        "target_duration_seconds": 924.7,
+        "cut_start_second": 191.492546,
+        "cut_end_second": 1115.944611,
+        "clip_duration_seconds": 924.452065,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0b1b335d091717"
+        },
+        {
+          "t": 5.0,
+          "dhash": "17d55d3705170f3f"
+        },
+        {
+          "t": 138.7,
+          "dhash": "071735879b9b1b1f"
+        },
+        {
+          "t": 277.4,
+          "dhash": "0f3f4c4c6c6a474b"
+        },
+        {
+          "t": 462.4,
+          "dhash": "1f0d0f0f2e061717"
+        },
+        {
+          "t": 647.3,
+          "dhash": "27252617131f193b"
+        },
+        {
+          "t": 786.0,
+          "dhash": "0f0f071757574b0b"
+        },
+        {
+          "t": 919.7,
+          "dhash": "0f0d1f1b93cb0f13"
+        }
+      ]
+    },
+    {
+      "video_id": "20230801_s0_aimee_davis_act4_mizdat",
+      "video_path": "20230801_s0_aimee_davis_act4_mizdat/20230801_s0_aimee_davis_act4_mizdat_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 26951,
+      "clip_start_second": 0.0,
+      "clip_end_second": 895.256736,
+      "duration_seconds": 898.3667,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230801_s0_aimee_davis_act4_mizdat",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 26951,
+        "target_duration_seconds": 898.3667,
+        "cut_start_second": 104.059207,
+        "cut_end_second": 999.315943,
+        "clip_duration_seconds": 895.256736,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f0b4f4f1f9f37"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0b0d0d4cc4a74707"
+        },
+        {
+          "t": 134.8,
+          "dhash": "1f1f172f3ce96323"
+        },
+        {
+          "t": 269.5,
+          "dhash": "0f0f0b17170f0f07"
+        },
+        {
+          "t": 449.2,
+          "dhash": "2f1f27b505b23b2f"
+        },
+        {
+          "t": 628.9,
+          "dhash": "030b8bcf87870f27"
+        },
+        {
+          "t": 763.6,
+          "dhash": "17478f1d1f0f0f2f"
+        },
+        {
+          "t": 893.4,
+          "dhash": "0f0d9faf8fa78707"
+        }
+      ]
+    },
+    {
+      "video_id": "20230803_s0_robert_howard_act2_kobpfk",
+      "video_path": "20230803_s0_robert_howard_act2_kobpfk/20230803_s0_robert_howard_act2_kobpfk_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27730,
+      "clip_start_second": 0.0,
+      "clip_end_second": 922.619022,
+      "duration_seconds": 924.3333,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230803_s0_robert_howard_act2_kobpfk",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27730,
+        "target_duration_seconds": 924.3333,
+        "cut_start_second": 126.354649,
+        "cut_end_second": 1048.973671,
+        "clip_duration_seconds": 922.619022,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0707070707030407"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f07070707030f0d"
+        },
+        {
+          "t": 138.6,
+          "dhash": "0f0f0e0e1d393d3f"
+        },
+        {
+          "t": 277.3,
+          "dhash": "07010d333b3f2f27"
+        },
+        {
+          "t": 462.2,
+          "dhash": "1f1f1f0e0f5a171f"
+        },
+        {
+          "t": 647.0,
+          "dhash": "071f786667637135"
+        },
+        {
+          "t": 785.7,
+          "dhash": "070f870e063b610d"
+        },
+        {
+          "t": 919.3,
+          "dhash": "0f0f07238327260f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230803_s0_robert_howard_act3_cusxmk",
+      "video_path": "20230803_s0_robert_howard_act3_cusxmk/20230803_s0_robert_howard_act3_cusxmk_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27133,
+      "clip_start_second": 0.0,
+      "clip_end_second": 901.355755,
+      "duration_seconds": 904.4333,
+      "num_records": 2,
+      "reconstruction": {
+        "sequence_key": "20230803_s0_robert_howard_act3_cusxmk",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27133,
+        "target_duration_seconds": 904.4333,
+        "cut_start_second": 161.916162,
+        "cut_end_second": 1063.271917,
+        "clip_duration_seconds": 901.355755,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "072f3b0f0727631d"
+        },
+        {
+          "t": 5.0,
+          "dhash": "076f3f0e0666492f"
+        },
+        {
+          "t": 135.7,
+          "dhash": "0f4f878787a61c19"
+        },
+        {
+          "t": 271.3,
+          "dhash": "034747474d4c4f47"
+        },
+        {
+          "t": 452.2,
+          "dhash": "0f1f1f0f0f0f2d0f"
+        },
+        {
+          "t": 633.1,
+          "dhash": "1f7f0f0f4e981d3f"
+        },
+        {
+          "t": 768.8,
+          "dhash": "0b1f0606d6a3312b"
+        },
+        {
+          "t": 899.4,
+          "dhash": "0f0f0e8c43c34d13"
+        }
+      ]
+    },
+    {
+      "video_id": "20230807_s0_dominique_frye_act1_2vfq4p",
+      "video_path": "20230807_s0_dominique_frye_act1_2vfq4p/20230807_s0_dominique_frye_act1_2vfq4p_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28449,
+      "clip_start_second": 0.0,
+      "clip_end_second": 944.982119,
+      "duration_seconds": 948.3,
+      "num_records": 1,
+      "reconstruction": {
+        "sequence_key": "20230807_s0_dominique_frye_act1_2vfq4p",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28449,
+        "target_duration_seconds": 948.3,
+        "cut_start_second": 228.767584,
+        "cut_end_second": 1173.749703,
+        "clip_duration_seconds": 944.982119,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f0f0f2f4e4f1f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f0f8f27676e4f0f"
+        },
+        {
+          "t": 142.2,
+          "dhash": "00003c2b3133692b"
+        },
+        {
+          "t": 284.5,
+          "dhash": "070f0f2b2b3a1b17"
+        },
+        {
+          "t": 474.1,
+          "dhash": "070fce8aac1e0f37"
+        },
+        {
+          "t": 663.8,
+          "dhash": "1b09010301010307"
+        },
+        {
+          "t": 806.1,
+          "dhash": "0303062230a10517"
+        },
+        {
+          "t": 943.3,
+          "dhash": "0f1f1b2939511d1b"
+        }
+      ]
+    },
+    {
+      "video_id": "20230807_s0_dominique_frye_act2_i1e9ps",
+      "video_path": "20230807_s0_dominique_frye_act2_i1e9ps/20230807_s0_dominique_frye_act2_i1e9ps_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27646,
+      "clip_start_second": 0.0,
+      "clip_end_second": 921.252581,
+      "duration_seconds": 921.5333,
+      "num_records": 2,
+      "reconstruction": {
+        "sequence_key": "20230807_s0_dominique_frye_act2_i1e9ps",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27646,
+        "target_duration_seconds": 921.5333,
+        "cut_start_second": 187.524127,
+        "cut_end_second": 1108.776708,
+        "clip_duration_seconds": 921.252581,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "07070f1b6b2f6b1f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0747072e4f672747"
+        },
+        {
+          "t": 138.2,
+          "dhash": "0f07070713309901"
+        },
+        {
+          "t": 276.5,
+          "dhash": "1f1f1b0d1d191517"
+        },
+        {
+          "t": 460.8,
+          "dhash": "2b41216b461f071b"
+        },
+        {
+          "t": 645.1,
+          "dhash": "070706070a2b6921"
+        },
+        {
+          "t": 783.3,
+          "dhash": "0f4f0f4f4e494d4f"
+        },
+        {
+          "t": 916.5,
+          "dhash": "1f4f0f26ee9f3f3f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230809_s1_laura_smith_act1_iarj4m",
+      "video_path": "20230809_s1_laura_smith_act1_iarj4m/20230809_s1_laura_smith_act1_iarj4m_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28134,
+      "clip_start_second": 0.0,
+      "clip_end_second": 932.817381,
+      "duration_seconds": 937.8,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230809_s1_laura_smith_act1_iarj4m",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28134,
+        "target_duration_seconds": 937.8,
+        "cut_start_second": 171.627782,
+        "cut_end_second": 1104.445163,
+        "clip_duration_seconds": 932.817381,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "1f1f0b1317372327"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1f1f1b13173f3b0f"
+        },
+        {
+          "t": 140.7,
+          "dhash": "2f2f9ebf8f9f1d1d"
+        },
+        {
+          "t": 281.3,
+          "dhash": "1b59b98df979793b"
+        },
+        {
+          "t": 468.9,
+          "dhash": "0b031c0d1f9eb337"
+        },
+        {
+          "t": 656.5,
+          "dhash": "0f0f4f4f87954b1b"
+        },
+        {
+          "t": 797.1,
+          "dhash": "171119051545c163"
+        },
+        {
+          "t": 932.8,
+          "dhash": "0f96b2a7b3bb5b1b"
+        }
+      ]
+    },
+    {
+      "video_id": "20230809_s1_laura_smith_act4_6xpf1z",
+      "video_path": "20230809_s1_laura_smith_act4_6xpf1z/20230809_s1_laura_smith_act4_6xpf1z_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28198,
+      "clip_start_second": 0.0,
+      "clip_end_second": 932.084178,
+      "duration_seconds": 939.9333,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230809_s1_laura_smith_act4_6xpf1z",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28198,
+        "target_duration_seconds": 939.9333,
+        "cut_start_second": 141.513275,
+        "cut_end_second": 1073.597453,
+        "clip_duration_seconds": 932.084178,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "07050f07c5d9c147"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0303058790998107"
+        },
+        {
+          "t": 141.0,
+          "dhash": "1f07874703832727"
+        },
+        {
+          "t": 282.0,
+          "dhash": "070f0f87070b0727"
+        },
+        {
+          "t": 470.0,
+          "dhash": "07070b8f4f0bd727"
+        },
+        {
+          "t": 658.0,
+          "dhash": "070faf0f4647972f"
+        },
+        {
+          "t": 798.9,
+          "dhash": "070f878f0703233f"
+        },
+        {
+          "t": 934.9,
+          "dhash": "0f0f8f4f4b17970f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230814_s0_leah_gaines_act0_o0s8gu",
+      "video_path": "20230814_s0_leah_gaines_act0_o0s8gu/20230814_s0_leah_gaines_act0_o0s8gu_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28133,
+      "clip_start_second": 0.0,
+      "clip_end_second": 932.150832,
+      "duration_seconds": 937.7667,
+      "num_records": 5,
+      "reconstruction": {
+        "sequence_key": "20230814_s0_leah_gaines_act0_o0s8gu",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28133,
+        "target_duration_seconds": 937.7667,
+        "cut_start_second": 130.938992,
+        "cut_end_second": 1063.089824,
+        "clip_duration_seconds": 932.150832,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "070f0f4d6b6e4d1f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "070f0f0b4dd53d0d"
+        },
+        {
+          "t": 140.7,
+          "dhash": "1f1f3f0b0f87431f"
+        },
+        {
+          "t": 281.3,
+          "dhash": "3f6d9f0f5f5fbf0f"
+        },
+        {
+          "t": 468.9,
+          "dhash": "0f03070b2ba76f0f"
+        },
+        {
+          "t": 656.4,
+          "dhash": "17170f0f2ba7630f"
+        },
+        {
+          "t": 797.1,
+          "dhash": "271f1f0f2ba72b07"
+        },
+        {
+          "t": 932.8,
+          "dhash": "0f3f7f7e36ca293b"
+        }
+      ]
+    },
+    {
+      "video_id": "20230815_s1_lisa_colon_act0_vqfseh",
+      "video_path": "20230815_s1_lisa_colon_act0_vqfseh/20230815_s1_lisa_colon_act0_vqfseh_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27600,
+      "clip_start_second": 0.0,
+      "clip_end_second": 919.386214,
+      "duration_seconds": 920.0,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230815_s1_lisa_colon_act0_vqfseh",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27600,
+        "target_duration_seconds": 920.0,
+        "cut_start_second": 153.216508,
+        "cut_end_second": 1072.602722,
+        "clip_duration_seconds": 919.386214,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "07030e8f0f0f0d0f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "03050f9e2789492f"
+        },
+        {
+          "t": 138.0,
+          "dhash": "170f0f1e07031f27"
+        },
+        {
+          "t": 276.0,
+          "dhash": "0303034f5a730707"
+        },
+        {
+          "t": 460.0,
+          "dhash": "071d1f2d6523131f"
+        },
+        {
+          "t": 644.0,
+          "dhash": "173d2e86161f2f27"
+        },
+        {
+          "t": 782.0,
+          "dhash": "070f4e6e4f170f0b"
+        },
+        {
+          "t": 915.0,
+          "dhash": "170f9e96171b0d0f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230815_s1_lisa_colon_act1_0skqwz",
+      "video_path": "20230815_s1_lisa_colon_act1_0skqwz/20230815_s1_lisa_colon_act1_0skqwz_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27280,
+      "clip_start_second": 0.0,
+      "clip_end_second": 902.988839,
+      "duration_seconds": 909.3333,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230815_s1_lisa_colon_act1_0skqwz",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27280,
+        "target_duration_seconds": 909.3333,
+        "cut_start_second": 145.946771,
+        "cut_end_second": 1048.93561,
+        "clip_duration_seconds": 902.988839,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "030f1e0e0387071f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "031fbd2f064e0f1f"
+        },
+        {
+          "t": 136.4,
+          "dhash": "1f0f1f0d2f27030b"
+        },
+        {
+          "t": 272.8,
+          "dhash": "0f1f0f0f2fa7230b"
+        },
+        {
+          "t": 454.7,
+          "dhash": "170f0f0d27351707"
+        },
+        {
+          "t": 636.5,
+          "dhash": "0f05170f8fcb4f0b"
+        },
+        {
+          "t": 772.9,
+          "dhash": "073d55242fbf4707"
+        },
+        {
+          "t": 904.3,
+          "dhash": "1f1f151d2d0d0f0b"
+        }
+      ]
+    },
+    {
+      "video_id": "20230817_s0_brittney_powell_act3_1t2she",
+      "video_path": "20230817_s0_brittney_powell_act3_1t2she/20230817_s0_brittney_powell_act3_1t2she_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 25342,
+      "clip_start_second": 0.0,
+      "clip_end_second": 839.965589,
+      "duration_seconds": 844.7333,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230817_s0_brittney_powell_act3_1t2she",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 25342,
+        "target_duration_seconds": 844.7333,
+        "cut_start_second": 189.433123,
+        "cut_end_second": 1029.398712,
+        "clip_duration_seconds": 839.965589,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f0f0f0d0f0f0b"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f0f0f0d0e0f0f0f"
+        },
+        {
+          "t": 126.7,
+          "dhash": "0f0101193d151511"
+        },
+        {
+          "t": 253.4,
+          "dhash": "0303010303014313"
+        },
+        {
+          "t": 422.4,
+          "dhash": "0729292111973127"
+        },
+        {
+          "t": 591.3,
+          "dhash": "0f67c5d547e77f37"
+        },
+        {
+          "t": 718.0,
+          "dhash": "050f8f8fcfcf0f0f"
+        },
+        {
+          "t": 839.7,
+          "dhash": "1f37333bab3a2b07"
+        }
+      ]
+    },
+    {
+      "video_id": "20230817_s1_rebecca_ward_act0_jwnzwk",
+      "video_path": "20230817_s1_rebecca_ward_act0_jwnzwk/20230817_s1_rebecca_ward_act0_jwnzwk_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27830,
+      "clip_start_second": 0.0,
+      "clip_end_second": 923.552208,
+      "duration_seconds": 927.6667,
+      "num_records": 1,
+      "reconstruction": {
+        "sequence_key": "20230817_s1_rebecca_ward_act0_jwnzwk",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27830,
+        "target_duration_seconds": 927.6667,
+        "cut_start_second": 206.925522,
+        "cut_end_second": 1130.47773,
+        "clip_duration_seconds": 923.552208,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0d27373e2f1f0f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "070f17d6c707554f"
+        },
+        {
+          "t": 139.2,
+          "dhash": "1c3e3c1c25191f23"
+        },
+        {
+          "t": 278.3,
+          "dhash": "03436366abc7612b"
+        },
+        {
+          "t": 463.8,
+          "dhash": "030707070717494b"
+        },
+        {
+          "t": 649.4,
+          "dhash": "074f2727272f6337"
+        },
+        {
+          "t": 788.5,
+          "dhash": "570f1f0f0f2f6727"
+        },
+        {
+          "t": 922.7,
+          "dhash": "0f0f0f37371b3933"
+        }
+      ]
+    },
+    {
+      "video_id": "20230817_s1_rebecca_ward_act1_v7qxvk",
+      "video_path": "20230817_s1_rebecca_ward_act1_v7qxvk/20230817_s1_rebecca_ward_act1_v7qxvk_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27491,
+      "clip_start_second": 0.0,
+      "clip_end_second": 916.3,
+      "duration_seconds": 916.3667,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230817_s1_rebecca_ward_act1_v7qxvk",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27491,
+        "target_duration_seconds": 916.3667,
+        "cut_start_second": 321.813723,
+        "cut_end_second": 1231.301513,
+        "clip_duration_seconds": 909.48779,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f070f17931f1717"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f0f0f131f1f171f"
+        },
+        {
+          "t": 137.5,
+          "dhash": "183c3c3c1c5e3c37"
+        },
+        {
+          "t": 274.9,
+          "dhash": "0b0d2987c3e3671b"
+        },
+        {
+          "t": 458.2,
+          "dhash": "1f272f2f3b0b4713"
+        },
+        {
+          "t": 641.5,
+          "dhash": "0f175b4353d39727"
+        },
+        {
+          "t": 778.9,
+          "dhash": "075f5f6f4b4b0707"
+        },
+        {
+          "t": 911.4,
+          "dhash": "0f0f8f8fcf4f4b2f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230821_s1_william_wilson_act1_mub6g0",
+      "video_path": "20230821_s1_william_wilson_act1_mub6g0/20230821_s1_william_wilson_act1_mub6g0_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28118,
+      "clip_start_second": 0.0,
+      "clip_end_second": 937.083376,
+      "duration_seconds": 937.2667,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230821_s1_william_wilson_act1_mub6g0",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28118,
+        "target_duration_seconds": 937.2667,
+        "cut_start_second": 100.825084,
+        "cut_end_second": 1037.90846,
+        "clip_duration_seconds": 937.083376,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f07034fce676707"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f0f0f4f4d5e0f07"
+        },
+        {
+          "t": 140.6,
+          "dhash": "0f2d2a3613535b0b"
+        },
+        {
+          "t": 281.2,
+          "dhash": "1f1f1b1f1b878f1f"
+        },
+        {
+          "t": 468.6,
+          "dhash": "1f1f1f0736370f1f"
+        },
+        {
+          "t": 656.1,
+          "dhash": "090303071b1f1b13"
+        },
+        {
+          "t": 796.7,
+          "dhash": "1717178793b7171f"
+        },
+        {
+          "t": 932.3,
+          "dhash": "37378e8e9e1e1b1b"
+        }
+      ]
+    },
+    {
+      "video_id": "20230821_s1_william_wilson_act2_4pmg5k",
+      "video_path": "20230821_s1_william_wilson_act2_4pmg5k/20230821_s1_william_wilson_act2_4pmg5k_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27953,
+      "clip_start_second": 0.0,
+      "clip_end_second": 925.351927,
+      "duration_seconds": 931.7667,
+      "num_records": 2,
+      "reconstruction": {
+        "sequence_key": "20230821_s1_william_wilson_act2_4pmg5k",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27953,
+        "target_duration_seconds": 931.7667,
+        "cut_start_second": 107.290319,
+        "cut_end_second": 1032.642246,
+        "clip_duration_seconds": 925.351927,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0707079e9a674707"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0703078e9e674707"
+        },
+        {
+          "t": 139.8,
+          "dhash": "1f2f8e4f17333667"
+        },
+        {
+          "t": 279.5,
+          "dhash": "0f1f8fcfab0b4f0f"
+        },
+        {
+          "t": 465.9,
+          "dhash": "3b1b9f1e1fb99963"
+        },
+        {
+          "t": 652.2,
+          "dhash": "0f07070f8a8d1303"
+        },
+        {
+          "t": 792.0,
+          "dhash": "07371d0d49173777"
+        },
+        {
+          "t": 926.8,
+          "dhash": "2b0f0d2b1b13475b"
+        }
+      ]
+    },
+    {
+      "video_id": "20230821_s1_william_wilson_act3_gnf0bz",
+      "video_path": "20230821_s1_william_wilson_act3_gnf0bz/20230821_s1_william_wilson_act3_gnf0bz_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27823,
+      "clip_start_second": 0.0,
+      "clip_end_second": 925.085296,
+      "duration_seconds": 927.4333,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230821_s1_william_wilson_act3_gnf0bz",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27823,
+        "target_duration_seconds": 927.4333,
+        "cut_start_second": 121.273767,
+        "cut_end_second": 1046.359063,
+        "clip_duration_seconds": 925.085296,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f0f4f6f76272f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f2f3f9b5b593937"
+        },
+        {
+          "t": 139.1,
+          "dhash": "03838f8f96965f57"
+        },
+        {
+          "t": 278.2,
+          "dhash": "0707070b0b0b0f0f"
+        },
+        {
+          "t": 463.7,
+          "dhash": "0743c34f0c462733"
+        },
+        {
+          "t": 649.2,
+          "dhash": "47453f170f0b0f17"
+        },
+        {
+          "t": 788.3,
+          "dhash": "031123e7c6c6650f"
+        },
+        {
+          "t": 922.4,
+          "dhash": "070f0f53030b191b"
+        }
+      ]
+    },
+    {
+      "video_id": "20230823_s0_evelyn_moody_act1_s82p2e",
+      "video_path": "20230823_s0_evelyn_moody_act1_s82p2e/20230823_s0_evelyn_moody_act1_s82p2e_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28047,
+      "clip_start_second": 0.0,
+      "clip_end_second": 929.551242,
+      "duration_seconds": 934.9,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230823_s0_evelyn_moody_act1_s82p2e",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28047,
+        "target_duration_seconds": 934.9,
+        "cut_start_second": 122.447559,
+        "cut_end_second": 1051.998801,
+        "clip_duration_seconds": 929.551242,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "1f1f8fa79f9f6f1f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "070f1f271fcf2b37"
+        },
+        {
+          "t": 140.2,
+          "dhash": "0b1fdfebd59e0727"
+        },
+        {
+          "t": 280.5,
+          "dhash": "176f4fc98d570707"
+        },
+        {
+          "t": 467.4,
+          "dhash": "0f0f1e1f53cf7917"
+        },
+        {
+          "t": 654.4,
+          "dhash": "2b5d52622a0c2727"
+        },
+        {
+          "t": 794.7,
+          "dhash": "1f1fb7cb8b4b0f17"
+        },
+        {
+          "t": 929.9,
+          "dhash": "070f9f9f9fb17137"
+        }
+      ]
+    },
+    {
+      "video_id": "20230823_s1_alison_riddle_act4_cj51l5",
+      "video_path": "20230823_s1_alison_riddle_act4_cj51l5/20230823_s1_alison_riddle_act4_cj51l5_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27592,
+      "clip_start_second": 0.0,
+      "clip_end_second": 914.953588,
+      "duration_seconds": 919.7333,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230823_s1_alison_riddle_act4_cj51l5",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27592,
+        "target_duration_seconds": 919.7333,
+        "cut_start_second": 108.828351,
+        "cut_end_second": 1023.781939,
+        "clip_duration_seconds": 914.953588,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "4e43773f9eaf3f3b"
+        },
+        {
+          "t": 5.0,
+          "dhash": "07773f3139594b2b"
+        },
+        {
+          "t": 138.0,
+          "dhash": "006e33b3322e6f6f"
+        },
+        {
+          "t": 275.9,
+          "dhash": "00603f3f30103933"
+        },
+        {
+          "t": 459.9,
+          "dhash": "006eb33f07133573"
+        },
+        {
+          "t": 643.8,
+          "dhash": "006f7113071b393b"
+        },
+        {
+          "t": 781.8,
+          "dhash": "070f0f0f0e260303"
+        },
+        {
+          "t": 914.7,
+          "dhash": "0f0fcfcfff2fef2f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230825_s1_alejandra_reynolds_act4_qmtzl9",
+      "video_path": "20230825_s1_alejandra_reynolds_act4_qmtzl9/20230825_s1_alejandra_reynolds_act4_qmtzl9_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 31368,
+      "clip_start_second": 0.0,
+      "clip_end_second": 1042.799792,
+      "duration_seconds": 1045.6,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230825_s1_alejandra_reynolds_act4_qmtzl9",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 31368,
+        "target_duration_seconds": 1045.6,
+        "cut_start_second": 205.464378,
+        "cut_end_second": 1248.26417,
+        "clip_duration_seconds": 1042.799792,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f674f6b371d1f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1f0f674f2b351d1f"
+        },
+        {
+          "t": 156.8,
+          "dhash": "0f03071927070f0f"
+        },
+        {
+          "t": 313.7,
+          "dhash": "0f0f0e064fcf6727"
+        },
+        {
+          "t": 522.8,
+          "dhash": "138dcf0f872f2315"
+        },
+        {
+          "t": 731.9,
+          "dhash": "070704da8f1f373f"
+        },
+        {
+          "t": 888.8,
+          "dhash": "171f332d3f328707"
+        },
+        {
+          "t": 1040.6,
+          "dhash": "1f0f2b091b233313"
+        }
+      ]
+    },
+    {
+      "video_id": "20230828_s0_kaylee_johnson_act0_h03kly",
+      "video_path": "20230828_s0_kaylee_johnson_act0_h03kly/20230828_s0_kaylee_johnson_act0_h03kly_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27738,
+      "clip_start_second": 0.0,
+      "clip_end_second": 920.719338,
+      "duration_seconds": 924.6,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230828_s0_kaylee_johnson_act0_h03kly",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27738,
+        "target_duration_seconds": 924.6,
+        "cut_start_second": 253.314905,
+        "cut_end_second": 1174.034243,
+        "clip_duration_seconds": 920.719338,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f0f8f8727271f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f0f3c39090b0513"
+        },
+        {
+          "t": 138.7,
+          "dhash": "2767d39093a7c507"
+        },
+        {
+          "t": 277.4,
+          "dhash": "1b5125291e0f071b"
+        },
+        {
+          "t": 462.3,
+          "dhash": "27612f3c3c3c1d1f"
+        },
+        {
+          "t": 647.2,
+          "dhash": "3f3f0b133326ef07"
+        },
+        {
+          "t": 785.9,
+          "dhash": "5f1f0f9c0d2d0d1f"
+        },
+        {
+          "t": 919.6,
+          "dhash": "2343238d1a150d0b"
+        }
+      ]
+    },
+    {
+      "video_id": "20230828_s0_kaylee_johnson_act2_2ew9cq",
+      "video_path": "20230828_s0_kaylee_johnson_act2_2ew9cq/20230828_s0_kaylee_johnson_act2_2ew9cq_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 29111,
+      "clip_start_second": 0.0,
+      "clip_end_second": 966.811968,
+      "duration_seconds": 970.3667,
+      "num_records": 5,
+      "reconstruction": {
+        "sequence_key": "20230828_s0_kaylee_johnson_act2_2ew9cq",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 29111,
+        "target_duration_seconds": 970.3667,
+        "cut_start_second": 95.337308,
+        "cut_end_second": 1062.149276,
+        "clip_duration_seconds": 966.811968,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "07071b1b9313131b"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0707131333b3191b"
+        },
+        {
+          "t": 145.6,
+          "dhash": "236767cf9f362707"
+        },
+        {
+          "t": 291.1,
+          "dhash": "376549534b0b0707"
+        },
+        {
+          "t": 485.2,
+          "dhash": "3767242d338b070b"
+        },
+        {
+          "t": 679.3,
+          "dhash": "0d0d89cab4a72713"
+        },
+        {
+          "t": 824.8,
+          "dhash": "272726252183470f"
+        },
+        {
+          "t": 965.4,
+          "dhash": "3f3f3b6acc9d0f0f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230828_s1_omar_patterson_act0_gc76xs",
+      "video_path": "20230828_s1_omar_patterson_act0_gc76xs/20230828_s1_omar_patterson_act0_gc76xs_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27667,
+      "clip_start_second": 0.0,
+      "clip_end_second": 920.252731,
+      "duration_seconds": 922.2333,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230828_s1_omar_patterson_act0_gc76xs",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27667,
+        "target_duration_seconds": 922.2333,
+        "cut_start_second": 328.807272,
+        "cut_end_second": 1249.060003,
+        "clip_duration_seconds": 920.252731,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "070f0f1b3b75192b"
+        },
+        {
+          "t": 5.0,
+          "dhash": "070f0f0b9bb51b2b"
+        },
+        {
+          "t": 138.3,
+          "dhash": "3a0e1e1e3e1e1f2f"
+        },
+        {
+          "t": 276.7,
+          "dhash": "1315171713131113"
+        },
+        {
+          "t": 461.1,
+          "dhash": "070f0b1b191e1f1b"
+        },
+        {
+          "t": 645.6,
+          "dhash": "1f8d8c895c2f1b0b"
+        },
+        {
+          "t": 783.9,
+          "dhash": "4363e3f133b13931"
+        },
+        {
+          "t": 917.2,
+          "dhash": "0305191b1d1f1b0f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230829_s1_angel_roberts_act3_7weiod",
+      "video_path": "20230829_s1_angel_roberts_act3_7weiod/20230829_s1_angel_roberts_act3_7weiod_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27627,
+      "clip_start_second": 0.0,
+      "clip_end_second": 917.619831,
+      "duration_seconds": 920.9,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230829_s1_angel_roberts_act3_7weiod",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27627,
+        "target_duration_seconds": 920.9,
+        "cut_start_second": 198.17502,
+        "cut_end_second": 1115.794851,
+        "clip_duration_seconds": 917.619831,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f1f3b0b2f271b13"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f1f7b5b0f271317"
+        },
+        {
+          "t": 138.1,
+          "dhash": "1f0f07878fa52d27"
+        },
+        {
+          "t": 276.3,
+          "dhash": "170fcacaeeef4d1f"
+        },
+        {
+          "t": 460.4,
+          "dhash": "070f078787b72527"
+        },
+        {
+          "t": 644.6,
+          "dhash": "133935307a7e2727"
+        },
+        {
+          "t": 782.8,
+          "dhash": "0f0f0f0f8d871b37"
+        },
+        {
+          "t": 915.9,
+          "dhash": "0f0f464e6a5a7d0f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230830_s0_jason_vaughn_act0_5r8hso",
+      "video_path": "20230830_s0_jason_vaughn_act0_5r8hso/20230830_s0_jason_vaughn_act0_5r8hso_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28480,
+      "clip_start_second": 0.0,
+      "clip_end_second": 943.182403,
+      "duration_seconds": 949.3333,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230830_s0_jason_vaughn_act0_5r8hso",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28480,
+        "target_duration_seconds": 949.3333,
+        "cut_start_second": 138.616933,
+        "cut_end_second": 1081.799336,
+        "clip_duration_seconds": 943.182403,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "03030707040c1717"
+        },
+        {
+          "t": 5.0,
+          "dhash": "03030b0a0e09090b"
+        },
+        {
+          "t": 142.4,
+          "dhash": "2e6e3e3c1e3e7b37"
+        },
+        {
+          "t": 284.8,
+          "dhash": "65051c2e8e0d1d1f"
+        },
+        {
+          "t": 474.7,
+          "dhash": "030f0f0f07075b1b"
+        },
+        {
+          "t": 664.5,
+          "dhash": "1f1f0f3b2201131f"
+        },
+        {
+          "t": 806.9,
+          "dhash": "070547656747431f"
+        },
+        {
+          "t": 944.3,
+          "dhash": "1f37170797df5f07"
+        }
+      ]
+    },
+    {
+      "video_id": "20230830_s0_jason_vaughn_act2_s6rlkq",
+      "video_path": "20230830_s0_jason_vaughn_act2_s6rlkq/20230830_s0_jason_vaughn_act2_s6rlkq_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28112,
+      "clip_start_second": 0.0,
+      "clip_end_second": 932.517431,
+      "duration_seconds": 937.0667,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230830_s0_jason_vaughn_act2_s6rlkq",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28112,
+        "target_duration_seconds": 937.0667,
+        "cut_start_second": 97.843324,
+        "cut_end_second": 1030.360755,
+        "clip_duration_seconds": 932.517431,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "27478993929b0b27"
+        },
+        {
+          "t": 5.0,
+          "dhash": "2f1f0f0e8e8b4b1b"
+        },
+        {
+          "t": 140.6,
+          "dhash": "17078f6f0f175727"
+        },
+        {
+          "t": 281.1,
+          "dhash": "074d2f2a160f4707"
+        },
+        {
+          "t": 468.5,
+          "dhash": "0b5147471daa1323"
+        },
+        {
+          "t": 655.9,
+          "dhash": "276745454a2e233b"
+        },
+        {
+          "t": 796.5,
+          "dhash": "0f07d1d5cf8f171f"
+        },
+        {
+          "t": 932.1,
+          "dhash": "3f3f1f0d4f4f5b3f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230830_s1_christy_ramirez_act0_0y2z11",
+      "video_path": "20230830_s1_christy_ramirez_act0_0y2z11/20230830_s1_christy_ramirez_act0_0y2z11_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28110,
+      "clip_start_second": 0.0,
+      "clip_end_second": 933.383965,
+      "duration_seconds": 937.0,
+      "num_records": 2,
+      "reconstruction": {
+        "sequence_key": "20230830_s1_christy_ramirez_act0_0y2z11",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28110,
+        "target_duration_seconds": 937.0,
+        "cut_start_second": 271.435148,
+        "cut_end_second": 1204.819113,
+        "clip_duration_seconds": 933.383965,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f1f3f2f2fcf3737"
+        },
+        {
+          "t": 5.0,
+          "dhash": "371f3f17264e1b1b"
+        },
+        {
+          "t": 140.5,
+          "dhash": "0f1f0f0f0711193b"
+        },
+        {
+          "t": 281.1,
+          "dhash": "070323050515312b"
+        },
+        {
+          "t": 468.5,
+          "dhash": "171f1e0e0e0d0d0f"
+        },
+        {
+          "t": 655.9,
+          "dhash": "0735070b1a7e6e3f"
+        },
+        {
+          "t": 796.4,
+          "dhash": "0f1b1b0f0f1b1b27"
+        },
+        {
+          "t": 932.0,
+          "dhash": "07071f1c1e1d1d1f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230831_s1_ronald_harris_act2_coheo9",
+      "video_path": "20230831_s1_ronald_harris_act2_coheo9/20230831_s1_ronald_harris_act2_coheo9_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28201,
+      "clip_start_second": 0.0,
+      "clip_end_second": 936.11686,
+      "duration_seconds": 940.0333,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230831_s1_ronald_harris_act2_coheo9",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28201,
+        "target_duration_seconds": 940.0333,
+        "cut_start_second": 121.443278,
+        "cut_end_second": 1057.560138,
+        "clip_duration_seconds": 936.11686,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "17078f0a0f0f2f0f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1f0f0f1f171e1f0f"
+        },
+        {
+          "t": 141.0,
+          "dhash": "1f0f0f9f5d1b4f0f"
+        },
+        {
+          "t": 282.0,
+          "dhash": "0f4f4f8b0f070f1b"
+        },
+        {
+          "t": 470.0,
+          "dhash": "3363e37373f33373"
+        },
+        {
+          "t": 658.0,
+          "dhash": "171d1d899b04c107"
+        },
+        {
+          "t": 799.0,
+          "dhash": "2b471f5b5b0b2d0f"
+        },
+        {
+          "t": 935.0,
+          "dhash": "0f0f0f460f1b1b0f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230905_s1_elizabeth_morgan_act4_m05bl9",
+      "video_path": "20230905_s1_elizabeth_morgan_act4_m05bl9/20230905_s1_elizabeth_morgan_act4_m05bl9_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27823,
+      "clip_start_second": 0.0,
+      "clip_end_second": 921.652514,
+      "duration_seconds": 927.4333,
+      "num_records": 5,
+      "reconstruction": {
+        "sequence_key": "20230905_s1_elizabeth_morgan_act4_m05bl9",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27823,
+        "target_duration_seconds": 927.4333,
+        "cut_start_second": 112.153988,
+        "cut_end_second": 1033.806502,
+        "clip_duration_seconds": 921.652514,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "07070b094dcd4d27"
+        },
+        {
+          "t": 5.0,
+          "dhash": "07030b0b63c3731b"
+        },
+        {
+          "t": 139.1,
+          "dhash": "03092d241e8e1f27"
+        },
+        {
+          "t": 278.2,
+          "dhash": "2f2b2baf67a92d37"
+        },
+        {
+          "t": 463.7,
+          "dhash": "1b5b0b2b4f3c7737"
+        },
+        {
+          "t": 649.2,
+          "dhash": "0f0f0b07375d3e3f"
+        },
+        {
+          "t": 788.3,
+          "dhash": "0f2b8bab2fb96d3f"
+        },
+        {
+          "t": 922.4,
+          "dhash": "070f0f0717c64727"
+        }
+      ]
+    },
+    {
+      "video_id": "20230906_s0_pam_nelson_act4_6st6k5",
+      "video_path": "20230906_s0_pam_nelson_act4_6st6k5/20230906_s0_pam_nelson_act4_6st6k5_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27319,
+      "clip_start_second": 0.0,
+      "clip_end_second": 909.254492,
+      "duration_seconds": 910.6333,
+      "num_records": 5,
+      "reconstruction": {
+        "sequence_key": "20230906_s0_pam_nelson_act4_6st6k5",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27319,
+        "target_duration_seconds": 910.6333,
+        "cut_start_second": 125.066222,
+        "cut_end_second": 1034.320714,
+        "clip_duration_seconds": 909.254492,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "171f1f9b1f1f5f3f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "07079797d94e5f1f"
+        },
+        {
+          "t": 136.6,
+          "dhash": "07074747632f0737"
+        },
+        {
+          "t": 273.2,
+          "dhash": "0747c5471d0c4f23"
+        },
+        {
+          "t": 455.3,
+          "dhash": "0f0f8f471b410d2b"
+        },
+        {
+          "t": 637.4,
+          "dhash": "038d8b0d131b1b53"
+        },
+        {
+          "t": 774.0,
+          "dhash": "0f0b0bab170b0953"
+        },
+        {
+          "t": 905.6,
+          "dhash": "3f2d253505151333"
+        }
+      ]
+    },
+    {
+      "video_id": "20230906_s1_ashley_owens_act1_up3aap",
+      "video_path": "20230906_s1_ashley_owens_act1_up3aap/20230906_s1_ashley_owens_act1_up3aap_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27395,
+      "clip_start_second": 0.0,
+      "clip_end_second": 911.754101,
+      "duration_seconds": 913.1667,
+      "num_records": 5,
+      "reconstruction": {
+        "sequence_key": "20230906_s1_ashley_owens_act1_up3aap",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27395,
+        "target_duration_seconds": 913.1667,
+        "cut_start_second": 244.947189,
+        "cut_end_second": 1156.70129,
+        "clip_duration_seconds": 911.754101,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "060b03070311090d"
+        },
+        {
+          "t": 5.0,
+          "dhash": "070d0707020e1e1f"
+        },
+        {
+          "t": 137.0,
+          "dhash": "0703070613095757"
+        },
+        {
+          "t": 274.0,
+          "dhash": "07070f0707171a07"
+        },
+        {
+          "t": 456.6,
+          "dhash": "070d0f0f0e8f4707"
+        },
+        {
+          "t": 639.2,
+          "dhash": "2f574f8f9d965347"
+        },
+        {
+          "t": 776.2,
+          "dhash": "17270c040d595b3b"
+        },
+        {
+          "t": 908.2,
+          "dhash": "3b3939354f477737"
+        }
+      ]
+    },
+    {
+      "video_id": "20230907_s1_mary_cook_act2_3nxql3",
+      "video_path": "20230907_s1_mary_cook_act2_3nxql3/20230907_s1_mary_cook_act2_3nxql3_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 26677,
+      "clip_start_second": 0.0,
+      "clip_end_second": 886.358155,
+      "duration_seconds": 889.2333,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230907_s1_mary_cook_act2_3nxql3",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 26677,
+        "target_duration_seconds": 889.2333,
+        "cut_start_second": 187.175135,
+        "cut_end_second": 1073.53329,
+        "clip_duration_seconds": 886.358155,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0305070716430707"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f072717070f0f0f"
+        },
+        {
+          "t": 133.4,
+          "dhash": "0f0f065f6f373f1f"
+        },
+        {
+          "t": 266.8,
+          "dhash": "0787160f19792227"
+        },
+        {
+          "t": 444.6,
+          "dhash": "0b4bc7b629286b33"
+        },
+        {
+          "t": 622.5,
+          "dhash": "1737732f9ebc7963"
+        },
+        {
+          "t": 755.8,
+          "dhash": "6f4d87bc71e4d317"
+        },
+        {
+          "t": 884.2,
+          "dhash": "0f0f1e159f072727"
+        }
+      ]
+    },
+    {
+      "video_id": "20230907_s1_mary_cook_act3_979xby",
+      "video_path": "20230907_s1_mary_cook_act3_979xby/20230907_s1_mary_cook_act3_979xby_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27523,
+      "clip_start_second": 0.0,
+      "clip_end_second": 914.986911,
+      "duration_seconds": 917.4333,
+      "num_records": 2,
+      "reconstruction": {
+        "sequence_key": "20230907_s1_mary_cook_act3_979xby",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27523,
+        "target_duration_seconds": 917.4333,
+        "cut_start_second": 146.76987,
+        "cut_end_second": 1061.756781,
+        "clip_duration_seconds": 914.986911,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f0f1f0f174f2f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f0f2f0f1f5f1733"
+        },
+        {
+          "t": 137.6,
+          "dhash": "0f0f070733a34d4b"
+        },
+        {
+          "t": 275.2,
+          "dhash": "3f1f1d5d5c0d1d13"
+        },
+        {
+          "t": 458.7,
+          "dhash": "1f75111f6f8f9f1b"
+        },
+        {
+          "t": 642.2,
+          "dhash": "070f0e4ec747970f"
+        },
+        {
+          "t": 779.8,
+          "dhash": "0f07a70727373b3b"
+        },
+        {
+          "t": 912.4,
+          "dhash": "0f0f0e0f0d470707"
+        }
+      ]
+    },
+    {
+      "video_id": "20230913_s1_austin_lopez_act1_iv3aw1",
+      "video_path": "20230913_s1_austin_lopez_act1_iv3aw1/20230913_s1_austin_lopez_act1_iv3aw1_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28839,
+      "clip_start_second": 0.0,
+      "clip_end_second": 959.946384,
+      "duration_seconds": 961.3,
+      "num_records": 3,
+      "reconstruction": {
+        "sequence_key": "20230913_s1_austin_lopez_act1_iv3aw1",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28839,
+        "target_duration_seconds": 961.3,
+        "cut_start_second": 173.555753,
+        "cut_end_second": 1133.502137,
+        "clip_duration_seconds": 959.946384,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "3f0d1f67679c870f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "7f0d1f674e9fa70f"
+        },
+        {
+          "t": 144.2,
+          "dhash": "371f1e1b1d1e1f17"
+        },
+        {
+          "t": 288.4,
+          "dhash": "37671327551d3d0b"
+        },
+        {
+          "t": 480.6,
+          "dhash": "1f131d0b2f8e8d33"
+        },
+        {
+          "t": 672.9,
+          "dhash": "1f0f47070d0e1f1f"
+        },
+        {
+          "t": 817.1,
+          "dhash": "0f1d1397cbcfdb23"
+        },
+        {
+          "t": 956.3,
+          "dhash": "1f0f0f0f0f1f730f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230914_s0_tamara_gibbs_act0_w1z65k",
+      "video_path": "20230914_s0_tamara_gibbs_act0_w1z65k/20230914_s0_tamara_gibbs_act0_w1z65k_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27866,
+      "clip_start_second": 0.0,
+      "clip_end_second": 924.918652,
+      "duration_seconds": 928.8667,
+      "num_records": 5,
+      "reconstruction": {
+        "sequence_key": "20230914_s0_tamara_gibbs_act0_w1z65k",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27866,
+        "target_duration_seconds": 928.8667,
+        "cut_start_second": 181.136383,
+        "cut_end_second": 1106.055035,
+        "clip_duration_seconds": 924.918652,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "371f371797530907"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1f0347272967710f"
+        },
+        {
+          "t": 139.3,
+          "dhash": "0a07241b4d554707"
+        },
+        {
+          "t": 278.7,
+          "dhash": "1723230b0a2b231f"
+        },
+        {
+          "t": 464.4,
+          "dhash": "1f7fbdb6f3efaf27"
+        },
+        {
+          "t": 650.2,
+          "dhash": "3f1d646567c76d47"
+        },
+        {
+          "t": 789.5,
+          "dhash": "337d4ba31a2e7173"
+        },
+        {
+          "t": 923.9,
+          "dhash": "0f6fdf5f3e5f7f3f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230914_s0_tamara_gibbs_act2_2kx50n",
+      "video_path": "20230914_s0_tamara_gibbs_act2_2kx50n/20230914_s0_tamara_gibbs_act2_2kx50n_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28170,
+      "clip_start_second": 0.0,
+      "clip_end_second": 935.950223,
+      "duration_seconds": 939.0,
+      "num_records": 5,
+      "reconstruction": {
+        "sequence_key": "20230914_s0_tamara_gibbs_act2_2kx50n",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28170,
+        "target_duration_seconds": 939.0,
+        "cut_start_second": 102.131114,
+        "cut_end_second": 1038.081337,
+        "clip_duration_seconds": 935.950223,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0301030303060707"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0303030302060707"
+        },
+        {
+          "t": 140.8,
+          "dhash": "171f0f1f1e0f0f0f"
+        },
+        {
+          "t": 281.7,
+          "dhash": "0f0f0f0f0f0d0d0f"
+        },
+        {
+          "t": 469.5,
+          "dhash": "3b1f07273155191f"
+        },
+        {
+          "t": 657.3,
+          "dhash": "3f1d5f0c0d0f0f1f"
+        },
+        {
+          "t": 798.1,
+          "dhash": "0f0f07070f0f0f0f"
+        },
+        {
+          "t": 934.0,
+          "dhash": "0f1f8d8f0f472b0f"
+        }
+      ]
+    },
+    {
+      "video_id": "20230918_s0_kevin_shaw_act2_5g4k0z",
+      "video_path": "20230918_s0_kevin_shaw_act2_5g4k0z/20230918_s0_kevin_shaw_act2_5g4k0z_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28414,
+      "clip_start_second": 0.0,
+      "clip_end_second": 943.582338,
+      "duration_seconds": 947.1333,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230918_s0_kevin_shaw_act2_5g4k0z",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28414,
+        "target_duration_seconds": 947.1333,
+        "cut_start_second": 94.734974,
+        "cut_end_second": 1038.317312,
+        "clip_duration_seconds": 943.582338,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f0f0f0f4b0d0f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1f0f0f0f0f59091f"
+        },
+        {
+          "t": 142.1,
+          "dhash": "0f071e0f0d0e0f0f"
+        },
+        {
+          "t": 284.1,
+          "dhash": "096b331f1e1f1f3f"
+        },
+        {
+          "t": 473.6,
+          "dhash": "073d0f0f4f0f0f0f"
+        },
+        {
+          "t": 663.0,
+          "dhash": "072f0f0f0f0f1b1f"
+        },
+        {
+          "t": 805.1,
+          "dhash": "1f1f0f0f1f1f1f2f"
+        },
+        {
+          "t": 942.1,
+          "dhash": "630f0f0f0e0c4533"
+        }
+      ]
+    },
+    {
+      "video_id": "20230919_s0_andrew_taylor_act3_6n13wu",
+      "video_path": "20230919_s0_andrew_taylor_act3_6n13wu/20230919_s0_andrew_taylor_act3_6n13wu_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 30479,
+      "clip_start_second": 0.0,
+      "clip_end_second": 1012.87125,
+      "duration_seconds": 1015.9667,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230919_s0_andrew_taylor_act3_6n13wu",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 30479,
+        "target_duration_seconds": 1015.9667,
+        "cut_start_second": 121.496908,
+        "cut_end_second": 1134.368158,
+        "clip_duration_seconds": 1012.87125,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0303070f178f4f4f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "03030307158f4f4f"
+        },
+        {
+          "t": 152.4,
+          "dhash": "230b0f8d160f0f17"
+        },
+        {
+          "t": 304.8,
+          "dhash": "3feb8bad0f1f4f27"
+        },
+        {
+          "t": 508.0,
+          "dhash": "031d97476735190f"
+        },
+        {
+          "t": 711.2,
+          "dhash": "3f7f3b1b2b5b1b07"
+        },
+        {
+          "t": 863.6,
+          "dhash": "1b4d8f0f1f8f0717"
+        },
+        {
+          "t": 1011.0,
+          "dhash": "070747c3d7d72717"
+        }
+      ]
+    },
+    {
+      "video_id": "20230926_s0_tasha_lee_act0_o7xjqq",
+      "video_path": "20230926_s0_tasha_lee_act0_o7xjqq/20230926_s0_tasha_lee_act0_o7xjqq_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27754,
+      "clip_start_second": 0.0,
+      "clip_end_second": 924.985308,
+      "duration_seconds": 925.1333,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230926_s0_tasha_lee_act0_o7xjqq",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27754,
+        "target_duration_seconds": 925.1333,
+        "cut_start_second": 287.393197,
+        "cut_end_second": 1212.378505,
+        "clip_duration_seconds": 924.985308,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "07078f8f9cbc7767"
+        },
+        {
+          "t": 5.0,
+          "dhash": "373737353515551f"
+        },
+        {
+          "t": 138.8,
+          "dhash": "17050b0f8d091d27"
+        },
+        {
+          "t": 277.5,
+          "dhash": "47674dd7e7df3f2f"
+        },
+        {
+          "t": 462.6,
+          "dhash": "4065070f058e470b"
+        },
+        {
+          "t": 647.6,
+          "dhash": "4361a11f0f0d550f"
+        },
+        {
+          "t": 786.4,
+          "dhash": "03838f6f4d4b7b3b"
+        },
+        {
+          "t": 920.1,
+          "dhash": "03c1c3e3532b593b"
+        }
+      ]
+    },
+    {
+      "video_id": "20230928_s0_grace_randolph_act4_j1cw74",
+      "video_path": "20230928_s0_grace_randolph_act4_j1cw74/20230928_s0_grace_randolph_act4_j1cw74_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 27948,
+      "clip_start_second": 0.0,
+      "clip_end_second": 927.251613,
+      "duration_seconds": 931.6,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230928_s0_grace_randolph_act4_j1cw74",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 27948,
+        "target_duration_seconds": 931.6,
+        "cut_start_second": 111.439608,
+        "cut_end_second": 1038.691221,
+        "clip_duration_seconds": 927.251613,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f1f8f8ece0f0f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f0f1f8f8f8e0d0f"
+        },
+        {
+          "t": 139.7,
+          "dhash": "0717341199995b3b"
+        },
+        {
+          "t": 279.5,
+          "dhash": "07c745cdc797b30b"
+        },
+        {
+          "t": 465.8,
+          "dhash": "1b1b331b9e85953b"
+        },
+        {
+          "t": 652.1,
+          "dhash": "3b23a7a7271f6f0f"
+        },
+        {
+          "t": 791.9,
+          "dhash": "1d23a3652e3e6f07"
+        },
+        {
+          "t": 926.6,
+          "dhash": "1f1f930193032327"
+        }
+      ]
+    },
+    {
+      "video_id": "20230929_s1_alan_burns_act2_hap6xx",
+      "video_path": "20230929_s1_alan_burns_act2_hap6xx/20230929_s1_alan_burns_act2_hap6xx_trimmed_rgb.mp4",
+      "fps": 30.0,
+      "num_frames": 28639,
+      "clip_start_second": 0.0,
+      "clip_end_second": 954.247292,
+      "duration_seconds": 954.6333,
+      "num_records": 4,
+      "reconstruction": {
+        "sequence_key": "20230929_s1_alan_burns_act2_hap6xx",
+        "source_file": "video_main_rgb",
+        "trimmed": true,
+        "trim_policy": "remove_setup_teardown_ends",
+        "target_fps": 30.0,
+        "target_num_frames": 28639,
+        "target_duration_seconds": 954.6333,
+        "cut_start_second": 120.110926,
+        "cut_end_second": 1074.358218,
+        "clip_duration_seconds": 954.247292,
+        "trim_method": "stream_copy"
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "3f0f1616161e1d0f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f19595b69393b1f"
+        },
+        {
+          "t": 143.2,
+          "dhash": "1e9ebe998f0f0707"
+        },
+        {
+          "t": 286.4,
+          "dhash": "163638a587879f1f"
+        },
+        {
+          "t": 477.3,
+          "dhash": "3b3f58010f0f0d13"
+        },
+        {
+          "t": 668.2,
+          "dhash": "773abac645a5030b"
+        },
+        {
+          "t": 811.4,
+          "dhash": "39391d0103030313"
+        },
+        {
+          "t": 949.6,
+          "dhash": "878341a507153727"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[CONDITIONED]
+Represent this video frame to answer the question: what is {criterion}?
+
+[UNCONDITIONED]
+Describe the overall semantic content of this egocentric video.

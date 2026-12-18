@@ -1,0 +1,1659 @@
+{
+  "dataset": "hd_epic",
+  "source": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/",
+  "notes": "HD-EPIC continuous source recordings; video_path mirrors upstream Videos/{participant}/{recording_id}.mp4 (lowercase videos/ prefix).",
+  "num_videos": 33,
+  "num_records": 125,
+  "videos": [
+    {
+      "video_id": "P01-20240202-110250",
+      "video_path": "videos/P01/P01-20240202-110250.mp4",
+      "fps": 30.0,
+      "num_frames": 11888,
+      "clip_start_second": 0.0,
+      "clip_end_second": 387.8,
+      "duration_seconds": 396.2667,
+      "num_records": 4,
+      "reconstruction": {
+        "participant": "P01",
+        "recording_id": "P01-20240202-110250",
+        "source_subpath": "Videos/P01/P01-20240202-110250.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "474f4f2f29597f37"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f4f07262736373f"
+        },
+        {
+          "t": 59.4,
+          "dhash": "3f3757d51d2f290f"
+        },
+        {
+          "t": 118.9,
+          "dhash": "17178f0f298bcf1f"
+        },
+        {
+          "t": 198.1,
+          "dhash": "13171f2f1b3b3713"
+        },
+        {
+          "t": 277.4,
+          "dhash": "0f0d970f3b190f37"
+        },
+        {
+          "t": 336.8,
+          "dhash": "0f0d8f9fd9190f07"
+        },
+        {
+          "t": 391.3,
+          "dhash": "273737392bab590f"
+        }
+      ]
+    },
+    {
+      "video_id": "P01-20240202-161354",
+      "video_path": "videos/P01/P01-20240202-161354.mp4",
+      "fps": 30.0,
+      "num_frames": 9828,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 327.6,
+      "num_records": 4,
+      "reconstruction": {
+        "participant": "P01",
+        "recording_id": "P01-20240202-161354",
+        "source_subpath": "Videos/P01/P01-20240202-161354.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "06170b0313131317"
+        },
+        {
+          "t": 5.0,
+          "dhash": "3f0d0d1d2d1d191f"
+        },
+        {
+          "t": 49.1,
+          "dhash": "3e7c3f1f9f171f17"
+        },
+        {
+          "t": 98.3,
+          "dhash": "1e1e1f4f4f9b0b1f"
+        },
+        {
+          "t": 163.8,
+          "dhash": "37753b8e8d1f2f13"
+        },
+        {
+          "t": 229.3,
+          "dhash": "32331306c447170f"
+        },
+        {
+          "t": 278.5,
+          "dhash": "0b59190105212b0f"
+        },
+        {
+          "t": 322.6,
+          "dhash": "0735330786171f17"
+        }
+      ]
+    },
+    {
+      "video_id": "P01-20240202-171220",
+      "video_path": "videos/P01/P01-20240202-171220.mp4",
+      "fps": 30.0,
+      "num_frames": 15390,
+      "clip_start_second": 0.0,
+      "clip_end_second": 513.0,
+      "duration_seconds": 513.0,
+      "num_records": 3,
+      "reconstruction": {
+        "participant": "P01",
+        "recording_id": "P01-20240202-171220",
+        "source_subpath": "Videos/P01/P01-20240202-171220.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "1f1f0b1b031b0b0f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "55c13919131b3b3f"
+        },
+        {
+          "t": 77.0,
+          "dhash": "072787c70f5f3b1f"
+        },
+        {
+          "t": 153.9,
+          "dhash": "0f1b2f3b2d950717"
+        },
+        {
+          "t": 256.5,
+          "dhash": "0f1103830703450f"
+        },
+        {
+          "t": 359.1,
+          "dhash": "03058dcdcf8d8f1b"
+        },
+        {
+          "t": 436.1,
+          "dhash": "27a5ad67c6ce2b3f"
+        },
+        {
+          "t": 508.0,
+          "dhash": "0f071b4d5bcf4b1b"
+        }
+      ]
+    },
+    {
+      "video_id": "P01-20240202-175627",
+      "video_path": "videos/P01/P01-20240202-175627.mp4",
+      "fps": 30.0,
+      "num_frames": 6052,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 201.7333,
+      "num_records": 4,
+      "reconstruction": {
+        "participant": "P01",
+        "recording_id": "P01-20240202-175627",
+        "source_subpath": "Videos/P01/P01-20240202-175627.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "1f170b0b09090b07"
+        },
+        {
+          "t": 5.0,
+          "dhash": "474747475e950f4f"
+        },
+        {
+          "t": 30.3,
+          "dhash": "05004df7371d1d37"
+        },
+        {
+          "t": 60.5,
+          "dhash": "636333070f2f4767"
+        },
+        {
+          "t": 100.9,
+          "dhash": "074779381b1b1537"
+        },
+        {
+          "t": 141.2,
+          "dhash": "0e0f8f879f57151f"
+        },
+        {
+          "t": 171.5,
+          "dhash": "17571d59494d4d1f"
+        },
+        {
+          "t": 196.7,
+          "dhash": "0307030f0f0f0f07"
+        }
+      ]
+    },
+    {
+      "video_id": "P01-20240203-184045",
+      "video_path": "videos/P01/P01-20240203-184045.mp4",
+      "fps": 30.0,
+      "num_frames": 1585,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 52.8333,
+      "num_records": 3,
+      "reconstruction": {
+        "participant": "P01",
+        "recording_id": "P01-20240203-184045",
+        "source_subpath": "Videos/P01/P01-20240203-184045.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "1f1f040c0d1d0d0f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "171f57175353630f"
+        },
+        {
+          "t": 7.9,
+          "dhash": "071f1f535b49531b"
+        },
+        {
+          "t": 15.8,
+          "dhash": "2586858ee84e4f1f"
+        },
+        {
+          "t": 26.4,
+          "dhash": "6063613d5e0f1f1f"
+        },
+        {
+          "t": 37.0,
+          "dhash": "1616171f1b153527"
+        },
+        {
+          "t": 44.9,
+          "dhash": "37773636969c490d"
+        },
+        {
+          "t": 47.8,
+          "dhash": "161e0f0f8ba13337"
+        }
+      ]
+    },
+    {
+      "video_id": "P01-20240203-184214",
+      "video_path": "videos/P01/P01-20240203-184214.mp4",
+      "fps": 30.0,
+      "num_frames": 39861,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 1328.7,
+      "num_records": 6,
+      "reconstruction": {
+        "participant": "P01",
+        "recording_id": "P01-20240203-184214",
+        "source_subpath": "Videos/P01/P01-20240203-184214.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "160606078fa75717"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0e4d6d6d1f37491b"
+        },
+        {
+          "t": 199.3,
+          "dhash": "0747e5ad4d0d2f07"
+        },
+        {
+          "t": 398.6,
+          "dhash": "0767d69767d7153f"
+        },
+        {
+          "t": 664.4,
+          "dhash": "1e9f8c0e17671b1f"
+        },
+        {
+          "t": 930.1,
+          "dhash": "0e6fe61d23639707"
+        },
+        {
+          "t": 1129.4,
+          "dhash": "0e07071f0f0f1f3b"
+        },
+        {
+          "t": 1323.7,
+          "dhash": "1767672727272773"
+        }
+      ]
+    },
+    {
+      "video_id": "P01-20240204-095114",
+      "video_path": "videos/P01/P01-20240204-095114.mp4",
+      "fps": 30.0,
+      "num_frames": 4966,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 165.5333,
+      "num_records": 4,
+      "reconstruction": {
+        "participant": "P01",
+        "recording_id": "P01-20240204-095114",
+        "source_subpath": "Videos/P01/P01-20240204-095114.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0e1f1f1b133b313f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "07878f8c0a992d6f"
+        },
+        {
+          "t": 24.8,
+          "dhash": "0001010187357533"
+        },
+        {
+          "t": 49.7,
+          "dhash": "40786e7366663113"
+        },
+        {
+          "t": 82.8,
+          "dhash": "0f0f0f8f0e0e1d19"
+        },
+        {
+          "t": 115.9,
+          "dhash": "3030171932333907"
+        },
+        {
+          "t": 140.7,
+          "dhash": "1c1e1f1f0e1a393b"
+        },
+        {
+          "t": 160.5,
+          "dhash": "6060e05d31715d1b"
+        }
+      ]
+    },
+    {
+      "video_id": "P01-20240204-120411",
+      "video_path": "videos/P01/P01-20240204-120411.mp4",
+      "fps": 30.0,
+      "num_frames": 7044,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 234.8,
+      "num_records": 3,
+      "reconstruction": {
+        "participant": "P01",
+        "recording_id": "P01-20240204-120411",
+        "source_subpath": "Videos/P01/P01-20240204-120411.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "1f0f0d0c283d191f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1f1d31313467131b"
+        },
+        {
+          "t": 35.2,
+          "dhash": "1440030714494b07"
+        },
+        {
+          "t": 70.4,
+          "dhash": "07010d12070d0d05"
+        },
+        {
+          "t": 117.4,
+          "dhash": "1f1f3b3a8f0f0d1d"
+        },
+        {
+          "t": 164.4,
+          "dhash": "0f050107134b1931"
+        },
+        {
+          "t": 199.6,
+          "dhash": "131107022227030d"
+        },
+        {
+          "t": 229.8,
+          "dhash": "0f093a1201654707"
+        }
+      ]
+    },
+    {
+      "video_id": "P02-20240210-092616",
+      "video_path": "videos/P02/P02-20240210-092616.mp4",
+      "fps": 30.0,
+      "num_frames": 1374,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 45.8,
+      "num_records": 5,
+      "reconstruction": {
+        "participant": "P02",
+        "recording_id": "P02-20240210-092616",
+        "source_subpath": "Videos/P02/P02-20240210-092616.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0707070505850f07"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1f0f8f878185874f"
+        },
+        {
+          "t": 6.9,
+          "dhash": "0f0f070b9a9f7917"
+        },
+        {
+          "t": 13.7,
+          "dhash": "4767e70746112763"
+        },
+        {
+          "t": 22.9,
+          "dhash": "234307472365670f"
+        },
+        {
+          "t": 32.1,
+          "dhash": "0b03578f2c6c6a13"
+        },
+        {
+          "t": 38.9,
+          "dhash": "07130797a95c6353"
+        },
+        {
+          "t": 40.8,
+          "dhash": "0729035727756923"
+        }
+      ]
+    },
+    {
+      "video_id": "P02-20240211-104948",
+      "video_path": "videos/P02/P02-20240211-104948.mp4",
+      "fps": 30.0,
+      "num_frames": 9647,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 321.5667,
+      "num_records": 4,
+      "reconstruction": {
+        "participant": "P02",
+        "recording_id": "P02-20240211-104948",
+        "source_subpath": "Videos/P02/P02-20240211-104948.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f1b111b331307"
+        },
+        {
+          "t": 5.0,
+          "dhash": "07c7c767afdd8713"
+        },
+        {
+          "t": 48.2,
+          "dhash": "1f1d9db33b0b1f3f"
+        },
+        {
+          "t": 96.5,
+          "dhash": "434b53722ab5751f"
+        },
+        {
+          "t": 160.8,
+          "dhash": "171717171f4b4b6f"
+        },
+        {
+          "t": 225.1,
+          "dhash": "171717151517052b"
+        },
+        {
+          "t": 273.3,
+          "dhash": "17170f0f0f8f0723"
+        },
+        {
+          "t": 316.6,
+          "dhash": "1f1d1c1c2929493f"
+        }
+      ]
+    },
+    {
+      "video_id": "P03-20240217-094713",
+      "video_path": "videos/P03/P03-20240217-094713.mp4",
+      "fps": 30.0,
+      "num_frames": 4844,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 161.4667,
+      "num_records": 5,
+      "reconstruction": {
+        "participant": "P03",
+        "recording_id": "P03-20240217-094713",
+        "source_subpath": "Videos/P03/P03-20240217-094713.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "070d3b2b3b495923"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0b090b0b0b8f111b"
+        },
+        {
+          "t": 24.2,
+          "dhash": "1f0f9d7cae352d2b"
+        },
+        {
+          "t": 48.4,
+          "dhash": "37315b1e3c3c3f3f"
+        },
+        {
+          "t": 80.7,
+          "dhash": "3f3b270fa7bd2b37"
+        },
+        {
+          "t": 113.0,
+          "dhash": "070703438623712b"
+        },
+        {
+          "t": 137.2,
+          "dhash": "07070f070f1f533b"
+        },
+        {
+          "t": 156.5,
+          "dhash": "07070f0f0f673b2b"
+        }
+      ]
+    },
+    {
+      "video_id": "P03-20240218-144430",
+      "video_path": "videos/P03/P03-20240218-144430.mp4",
+      "fps": 30.0,
+      "num_frames": 26272,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 875.7333,
+      "num_records": 5,
+      "reconstruction": {
+        "participant": "P03",
+        "recording_id": "P03-20240218-144430",
+        "source_subpath": "Videos/P03/P03-20240218-144430.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f1f3f2f0f171b0f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "070707071d9d2d27"
+        },
+        {
+          "t": 131.4,
+          "dhash": "070705858587cd1f"
+        },
+        {
+          "t": 262.7,
+          "dhash": "070fcf093d2f6d3f"
+        },
+        {
+          "t": 437.9,
+          "dhash": "3f3f0f0d9f1f7b1f"
+        },
+        {
+          "t": 613.0,
+          "dhash": "175fbd3c5cad3f3b"
+        },
+        {
+          "t": 744.4,
+          "dhash": "1f3d1f0f4f0f0f13"
+        },
+        {
+          "t": 870.7,
+          "dhash": "0f1333c756ae5f5f"
+        }
+      ]
+    },
+    {
+      "video_id": "P04-20240414-172534",
+      "video_path": "videos/P04/P04-20240414-172534.mp4",
+      "fps": 30.0,
+      "num_frames": 3565,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 118.8333,
+      "num_records": 3,
+      "reconstruction": {
+        "participant": "P04",
+        "recording_id": "P04-20240414-172534",
+        "source_subpath": "Videos/P04/P04-20240414-172534.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0b0bcd0796c30717"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0727270f2ec68b17"
+        },
+        {
+          "t": 17.8,
+          "dhash": "2f0f4303cd468b13"
+        },
+        {
+          "t": 35.6,
+          "dhash": "1f1f6ba72aca1f13"
+        },
+        {
+          "t": 59.4,
+          "dhash": "074d8d1733311b17"
+        },
+        {
+          "t": 83.2,
+          "dhash": "1f478346368b8b0b"
+        },
+        {
+          "t": 101.0,
+          "dhash": "3b0f1f171e1e0b1b"
+        },
+        {
+          "t": 113.8,
+          "dhash": "03070b07962b7b13"
+        }
+      ]
+    },
+    {
+      "video_id": "P04-20240415-175615",
+      "video_path": "videos/P04/P04-20240415-175615.mp4",
+      "fps": 30.0,
+      "num_frames": 27551,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 918.3667,
+      "num_records": 6,
+      "reconstruction": {
+        "participant": "P04",
+        "recording_id": "P04-20240415-175615",
+        "source_subpath": "Videos/P04/P04-20240415-175615.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "072586cf63e3c327"
+        },
+        {
+          "t": 5.0,
+          "dhash": "3f1b131d6f1e3d37"
+        },
+        {
+          "t": 137.8,
+          "dhash": "0d0c0c830d090b27"
+        },
+        {
+          "t": 275.5,
+          "dhash": "0f078b1606a50f13"
+        },
+        {
+          "t": 459.2,
+          "dhash": "0f03120605070b1b"
+        },
+        {
+          "t": 642.9,
+          "dhash": "072f0fcf8f474301"
+        },
+        {
+          "t": 780.6,
+          "dhash": "0f5747874f4d1133"
+        },
+        {
+          "t": 913.4,
+          "dhash": "1353021657990d1b"
+        }
+      ]
+    },
+    {
+      "video_id": "P05-20240423-172243",
+      "video_path": "videos/P05/P05-20240423-172243.mp4",
+      "fps": 30.0,
+      "num_frames": 10374,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 345.8,
+      "num_records": 5,
+      "reconstruction": {
+        "participant": "P05",
+        "recording_id": "P05-20240423-172243",
+        "source_subpath": "Videos/P05/P05-20240423-172243.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "3b1b1b161a5b171f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "034303072347473f"
+        },
+        {
+          "t": 51.9,
+          "dhash": "1d650f4fa3bb694f"
+        },
+        {
+          "t": 103.7,
+          "dhash": "2e0acbcb959b5713"
+        },
+        {
+          "t": 172.9,
+          "dhash": "170d0d4e63135b1b"
+        },
+        {
+          "t": 242.1,
+          "dhash": "37753636162e4723"
+        },
+        {
+          "t": 293.9,
+          "dhash": "0f4d21391303071f"
+        },
+        {
+          "t": 340.8,
+          "dhash": "27220607878d1d07"
+        }
+      ]
+    },
+    {
+      "video_id": "P05-20240423-183358",
+      "video_path": "videos/P05/P05-20240423-183358.mp4",
+      "fps": 30.0,
+      "num_frames": 1179,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 39.3,
+      "num_records": 3,
+      "reconstruction": {
+        "participant": "P05",
+        "recording_id": "P05-20240423-183358",
+        "source_subpath": "Videos/P05/P05-20240423-183358.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f0f0b0303191b"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f07270f0f0f0723"
+        },
+        {
+          "t": 5.9,
+          "dhash": "0b039342471b0f2f"
+        },
+        {
+          "t": 11.8,
+          "dhash": "0301273f33216313"
+        },
+        {
+          "t": 19.6,
+          "dhash": "4f4f6f2e8f3d2d3f"
+        },
+        {
+          "t": 27.5,
+          "dhash": "4e5ede5c95154917"
+        },
+        {
+          "t": 33.4,
+          "dhash": "0b4d4ad123171d3f"
+        },
+        {
+          "t": 34.3,
+          "dhash": "47cdd12317137333"
+        }
+      ]
+    },
+    {
+      "video_id": "P05-20240424-090812",
+      "video_path": "videos/P05/P05-20240424-090812.mp4",
+      "fps": 30.0,
+      "num_frames": 4854,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 161.8,
+      "num_records": 3,
+      "reconstruction": {
+        "participant": "P05",
+        "recording_id": "P05-20240424-090812",
+        "source_subpath": "Videos/P05/P05-20240424-090812.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "1b1f0f0a0a1b1b3f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f471f0e35383d1f"
+        },
+        {
+          "t": 24.3,
+          "dhash": "0f0d0d0e2e8f2b3f"
+        },
+        {
+          "t": 48.5,
+          "dhash": "0f0d090d9c97291f"
+        },
+        {
+          "t": 80.9,
+          "dhash": "1f353d1706898507"
+        },
+        {
+          "t": 113.3,
+          "dhash": "07070f0c1f553727"
+        },
+        {
+          "t": 137.5,
+          "dhash": "1f0f1f8f8f1f1b3b"
+        },
+        {
+          "t": 156.8,
+          "dhash": "07171f9a1c1d1d1f"
+        }
+      ]
+    },
+    {
+      "video_id": "P05-20240425-171455",
+      "video_path": "videos/P05/P05-20240425-171455.mp4",
+      "fps": 30.0,
+      "num_frames": 32059,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 1068.6333,
+      "num_records": 3,
+      "reconstruction": {
+        "participant": "P05",
+        "recording_id": "P05-20240425-171455",
+        "source_subpath": "Videos/P05/P05-20240425-171455.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0b3b3b2f17373737"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0606061717074707"
+        },
+        {
+          "t": 160.3,
+          "dhash": "42602f137703090b"
+        },
+        {
+          "t": 320.6,
+          "dhash": "1e4eb1679d1f1337"
+        },
+        {
+          "t": 534.3,
+          "dhash": "070d0b1187231b17"
+        },
+        {
+          "t": 748.0,
+          "dhash": "1b1b5b1f1f5e1f1b"
+        },
+        {
+          "t": 908.3,
+          "dhash": "171625252d374353"
+        },
+        {
+          "t": 1063.6,
+          "dhash": "1c1f1f8f0f8b0b07"
+        }
+      ]
+    },
+    {
+      "video_id": "P05-20240425-173353",
+      "video_path": "videos/P05/P05-20240425-173353.mp4",
+      "fps": 30.0,
+      "num_frames": 19263,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 642.1,
+      "num_records": 3,
+      "reconstruction": {
+        "participant": "P05",
+        "recording_id": "P05-20240425-173353",
+        "source_subpath": "Videos/P05/P05-20240425-173353.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0f0f0f0f070f6f17"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1f0e9ede4c8d0f07"
+        },
+        {
+          "t": 96.3,
+          "dhash": "266766272d2bdd17"
+        },
+        {
+          "t": 192.6,
+          "dhash": "03072e866436170f"
+        },
+        {
+          "t": 321.1,
+          "dhash": "13313c34945bd117"
+        },
+        {
+          "t": 449.5,
+          "dhash": "0b0b022533cb4b13"
+        },
+        {
+          "t": 545.8,
+          "dhash": "0b1b8605338bc717"
+        },
+        {
+          "t": 637.1,
+          "dhash": "0717064e0606253b"
+        }
+      ]
+    },
+    {
+      "video_id": "P05-20240426-092000",
+      "video_path": "videos/P05/P05-20240426-092000.mp4",
+      "fps": 30.0,
+      "num_frames": 2960,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 98.6667,
+      "num_records": 4,
+      "reconstruction": {
+        "participant": "P05",
+        "recording_id": "P05-20240426-092000",
+        "source_subpath": "Videos/P05/P05-20240426-092000.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "070707070707070f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1f1f0f4f0b3f2f2b"
+        },
+        {
+          "t": 14.8,
+          "dhash": "1f0f0f8e1e175553"
+        },
+        {
+          "t": 29.6,
+          "dhash": "1f0d0e0e171b3363"
+        },
+        {
+          "t": 49.3,
+          "dhash": "0f6f0f0e1e3f3333"
+        },
+        {
+          "t": 69.1,
+          "dhash": "0f0f0f0e9ebf311f"
+        },
+        {
+          "t": 83.9,
+          "dhash": "1313190c1c090d3b"
+        },
+        {
+          "t": 93.7,
+          "dhash": "1f0f0f0f4f1b1f1f"
+        }
+      ]
+    },
+    {
+      "video_id": "P05-20240427-150402",
+      "video_path": "videos/P05/P05-20240427-150402.mp4",
+      "fps": 30.0,
+      "num_frames": 5543,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 184.7667,
+      "num_records": 3,
+      "reconstruction": {
+        "participant": "P05",
+        "recording_id": "P05-20240427-150402",
+        "source_subpath": "Videos/P05/P05-20240427-150402.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "07131313a70f0f1f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f2525070e1f1b0f"
+        },
+        {
+          "t": 27.7,
+          "dhash": "4e6f273b9d1b6d0f"
+        },
+        {
+          "t": 55.4,
+          "dhash": "0f052d0507e63b2f"
+        },
+        {
+          "t": 92.4,
+          "dhash": "0b0b034e07078b1f"
+        },
+        {
+          "t": 129.3,
+          "dhash": "2f6d0f0f0f0b150f"
+        },
+        {
+          "t": 157.1,
+          "dhash": "030286190fab2b0f"
+        },
+        {
+          "t": 179.8,
+          "dhash": "0b090b0307170717"
+        }
+      ]
+    },
+    {
+      "video_id": "P06-20240510-094438",
+      "video_path": "videos/P06/P06-20240510-094438.mp4",
+      "fps": 30.0,
+      "num_frames": 6006,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 200.2,
+      "num_records": 5,
+      "reconstruction": {
+        "participant": "P06",
+        "recording_id": "P06-20240510-094438",
+        "source_subpath": "Videos/P06/P06-20240510-094438.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "3333338ea993070f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1f1c181c8359df3b"
+        },
+        {
+          "t": 30.0,
+          "dhash": "1f1c1c1c0b5d5f3f"
+        },
+        {
+          "t": 60.1,
+          "dhash": "37373c3615b53537"
+        },
+        {
+          "t": 100.1,
+          "dhash": "377186a627343b13"
+        },
+        {
+          "t": 140.1,
+          "dhash": "17393f3a3a2b0d1b"
+        },
+        {
+          "t": 170.2,
+          "dhash": "1a7e529395bd391b"
+        },
+        {
+          "t": 195.2,
+          "dhash": "1f1dd89696961d0b"
+        }
+      ]
+    },
+    {
+      "video_id": "P06-20240510-135423",
+      "video_path": "videos/P06/P06-20240510-135423.mp4",
+      "fps": 30.0,
+      "num_frames": 13013,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 433.7667,
+      "num_records": 4,
+      "reconstruction": {
+        "participant": "P06",
+        "recording_id": "P06-20240510-135423",
+        "source_subpath": "Videos/P06/P06-20240510-135423.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "03474646460f0f1f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "077d6d69f9b96d1f"
+        },
+        {
+          "t": 65.1,
+          "dhash": "0fcfd2d6fa7e7927"
+        },
+        {
+          "t": 130.1,
+          "dhash": "0f0c9c8c494d0f37"
+        },
+        {
+          "t": 216.9,
+          "dhash": "070f07476a9b1d0f"
+        },
+        {
+          "t": 303.6,
+          "dhash": "07e12529ab82d353"
+        },
+        {
+          "t": 368.7,
+          "dhash": "031b171f1a47333b"
+        },
+        {
+          "t": 428.8,
+          "dhash": "7575665756ed371f"
+        }
+      ]
+    },
+    {
+      "video_id": "P07-20240529-134410",
+      "video_path": "videos/P07/P07-20240529-134410.mp4",
+      "fps": 30.0,
+      "num_frames": 31921,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 1064.0333,
+      "num_records": 4,
+      "reconstruction": {
+        "participant": "P07",
+        "recording_id": "P07-20240529-134410",
+        "source_subpath": "Videos/P07/P07-20240529-134410.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "1f1f1f5f171b393b"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1f1f1f1f1b13171f"
+        },
+        {
+          "t": 159.6,
+          "dhash": "0303030707071717"
+        },
+        {
+          "t": 319.2,
+          "dhash": "0f25e3cb59963503"
+        },
+        {
+          "t": 532.0,
+          "dhash": "0f0f1e1d3a6b0f1b"
+        },
+        {
+          "t": 744.8,
+          "dhash": "030109292737150f"
+        },
+        {
+          "t": 904.4,
+          "dhash": "1f0f1b1b070d0b17"
+        },
+        {
+          "t": 1059.0,
+          "dhash": "170f0f9f3e17130f"
+        }
+      ]
+    },
+    {
+      "video_id": "P07-20240529-191007",
+      "video_path": "videos/P07/P07-20240529-191007.mp4",
+      "fps": 30.0,
+      "num_frames": 57325,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 1910.8333,
+      "num_records": 3,
+      "reconstruction": {
+        "participant": "P07",
+        "recording_id": "P07-20240529-191007",
+        "source_subpath": "Videos/P07/P07-20240529-191007.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "074f0f8f0d0d0f0f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "4343c3c3c3a72f37"
+        },
+        {
+          "t": 286.6,
+          "dhash": "3e1f3d3d2f270f07"
+        },
+        {
+          "t": 573.2,
+          "dhash": "3f1ffd3e3f071307"
+        },
+        {
+          "t": 955.4,
+          "dhash": "0b6be3e3daca5333"
+        },
+        {
+          "t": 1337.6,
+          "dhash": "1b1f1d171f173727"
+        },
+        {
+          "t": 1624.2,
+          "dhash": "0f436f2b3bd71f1f"
+        },
+        {
+          "t": 1905.8,
+          "dhash": "0165250787430707"
+        }
+      ]
+    },
+    {
+      "video_id": "P07-20240529-194518",
+      "video_path": "videos/P07/P07-20240529-194518.mp4",
+      "fps": 30.0,
+      "num_frames": 51071,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 1702.3667,
+      "num_records": 5,
+      "reconstruction": {
+        "participant": "P07",
+        "recording_id": "P07-20240529-194518",
+        "source_subpath": "Videos/P07/P07-20240529-194518.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "07071707071b172f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "3f3d0d0d19130b03"
+        },
+        {
+          "t": 255.4,
+          "dhash": "3f3d1f0d054d110b"
+        },
+        {
+          "t": 510.7,
+          "dhash": "03070f4e0f070307"
+        },
+        {
+          "t": 851.2,
+          "dhash": "170f9e9f9c2b272f"
+        },
+        {
+          "t": 1191.7,
+          "dhash": "7b5b3b894dd39b2f"
+        },
+        {
+          "t": 1447.0,
+          "dhash": "0f7f5f4fbf9f3337"
+        },
+        {
+          "t": 1697.4,
+          "dhash": "032dabb336393337"
+        }
+      ]
+    },
+    {
+      "video_id": "P07-20240530-111344",
+      "video_path": "videos/P07/P07-20240530-111344.mp4",
+      "fps": 30.0,
+      "num_frames": 4775,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 159.1667,
+      "num_records": 2,
+      "reconstruction": {
+        "participant": "P07",
+        "recording_id": "P07-20240530-111344",
+        "source_subpath": "Videos/P07/P07-20240530-111344.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "0707175767133327"
+        },
+        {
+          "t": 5.0,
+          "dhash": "07050b1818531b07"
+        },
+        {
+          "t": 23.9,
+          "dhash": "1f454c686c553507"
+        },
+        {
+          "t": 47.8,
+          "dhash": "012125b521276703"
+        },
+        {
+          "t": 79.6,
+          "dhash": "3b35176713ab431f"
+        },
+        {
+          "t": 111.4,
+          "dhash": "3f5b3b3b0b4f071f"
+        },
+        {
+          "t": 135.3,
+          "dhash": "1b11c1c38e8b070f"
+        },
+        {
+          "t": 154.2,
+          "dhash": "0f472d4d0c1a1b1f"
+        }
+      ]
+    },
+    {
+      "video_id": "P08-20240614-085000",
+      "video_path": "videos/P08/P08-20240614-085000.mp4",
+      "fps": 30.0,
+      "num_frames": 32637,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 1087.9,
+      "num_records": 3,
+      "reconstruction": {
+        "participant": "P08",
+        "recording_id": "P08-20240614-085000",
+        "source_subpath": "Videos/P08/P08-20240614-085000.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "1f0f079ec78f0b37"
+        },
+        {
+          "t": 5.0,
+          "dhash": "1b19191b090b2f0f"
+        },
+        {
+          "t": 163.2,
+          "dhash": "1f0f0f0f0e8fad17"
+        },
+        {
+          "t": 326.4,
+          "dhash": "0f2d4153592a7567"
+        },
+        {
+          "t": 544.0,
+          "dhash": "0f0b1791c90f331f"
+        },
+        {
+          "t": 761.5,
+          "dhash": "0f1f0f0b1a164b0f"
+        },
+        {
+          "t": 924.7,
+          "dhash": "0f1f1f0e1f2f8f1b"
+        },
+        {
+          "t": 1082.9,
+          "dhash": "072727a7274a2f07"
+        }
+      ]
+    },
+    {
+      "video_id": "P08-20240614-132938",
+      "video_path": "videos/P08/P08-20240614-132938.mp4",
+      "fps": 30.0,
+      "num_frames": 4754,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 158.4667,
+      "num_records": 2,
+      "reconstruction": {
+        "participant": "P08",
+        "recording_id": "P08-20240614-132938",
+        "source_subpath": "Videos/P08/P08-20240614-132938.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "176333f32716071f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "0f1f0f0ea60c251f"
+        },
+        {
+          "t": 23.8,
+          "dhash": "3e3f3c9c1b0a431f"
+        },
+        {
+          "t": 47.5,
+          "dhash": "07070343ca8d0727"
+        },
+        {
+          "t": 79.2,
+          "dhash": "0f0f0e0e8b979f17"
+        },
+        {
+          "t": 110.9,
+          "dhash": "1b5357168f8f0d33"
+        },
+        {
+          "t": 134.7,
+          "dhash": "1f1f1f3b7e646313"
+        },
+        {
+          "t": 153.5,
+          "dhash": "0f07ed7c3d1b753f"
+        }
+      ]
+    },
+    {
+      "video_id": "P09-20240621-093545",
+      "video_path": "videos/P09/P09-20240621-093545.mp4",
+      "fps": 30.0,
+      "num_frames": 88798,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 2959.9333,
+      "num_records": 5,
+      "reconstruction": {
+        "participant": "P09",
+        "recording_id": "P09-20240621-093545",
+        "source_subpath": "Videos/P09/P09-20240621-093545.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "377d3c3c3c978f0f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "333f3e3e3e9f8f0f"
+        },
+        {
+          "t": 444.0,
+          "dhash": "1f0f8c9e47317937"
+        },
+        {
+          "t": 888.0,
+          "dhash": "61070e0d184d233b"
+        },
+        {
+          "t": 1480.0,
+          "dhash": "49697f233159693b"
+        },
+        {
+          "t": 2072.0,
+          "dhash": "2f6767656a26312b"
+        },
+        {
+          "t": 2515.9,
+          "dhash": "3c3e3e3f1f1d3d2f"
+        },
+        {
+          "t": 2954.9,
+          "dhash": "0f4fc78b058c0527"
+        }
+      ]
+    },
+    {
+      "video_id": "P09-20240622-162302",
+      "video_path": "videos/P09/P09-20240622-162302.mp4",
+      "fps": 30.0,
+      "num_frames": 31752,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 1058.4,
+      "num_records": 2,
+      "reconstruction": {
+        "participant": "P09",
+        "recording_id": "P09-20240622-162302",
+        "source_subpath": "Videos/P09/P09-20240622-162302.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "7f5d6d7d1d1d1f1f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "173f3f1f17bc7d3b"
+        },
+        {
+          "t": 158.8,
+          "dhash": "1f1f1f0f0f4e272b"
+        },
+        {
+          "t": 317.5,
+          "dhash": "076f0f9f9d7f1b17"
+        },
+        {
+          "t": 529.2,
+          "dhash": "0f17970737bd1f1f"
+        },
+        {
+          "t": 740.9,
+          "dhash": "0545050e0e072b07"
+        },
+        {
+          "t": 899.6,
+          "dhash": "0f0f0f1f1fd7d773"
+        },
+        {
+          "t": 1053.4,
+          "dhash": "3f3b3b0f0fab6727"
+        }
+      ]
+    },
+    {
+      "video_id": "P09-20240622-194642",
+      "video_path": "videos/P09/P09-20240622-194642.mp4",
+      "fps": 30.0,
+      "num_frames": 11303,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 376.7667,
+      "num_records": 5,
+      "reconstruction": {
+        "participant": "P09",
+        "recording_id": "P09-20240622-194642",
+        "source_subpath": "Videos/P09/P09-20240622-194642.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "6f47e76353cf1f1f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "2365346e1f0f290f"
+        },
+        {
+          "t": 56.5,
+          "dhash": "0f0f17170b03991f"
+        },
+        {
+          "t": 113.0,
+          "dhash": "1f0f0f0f0e27231f"
+        },
+        {
+          "t": 188.4,
+          "dhash": "0f0f8f8787531b1f"
+        },
+        {
+          "t": 263.7,
+          "dhash": "1f1f1f1f3f67773b"
+        },
+        {
+          "t": 320.3,
+          "dhash": "0745840705052323"
+        },
+        {
+          "t": 371.8,
+          "dhash": "1f03a64b4d0f0f07"
+        }
+      ]
+    },
+    {
+      "video_id": "P09-20240623-154547",
+      "video_path": "videos/P09/P09-20240623-154547.mp4",
+      "fps": 30.0,
+      "num_frames": 1062,
+      "clip_start_second": 0.0,
+      "clip_end_second": null,
+      "duration_seconds": 35.4,
+      "num_records": 2,
+      "reconstruction": {
+        "participant": "P09",
+        "recording_id": "P09-20240623-154547",
+        "source_subpath": "Videos/P09/P09-20240623-154547.mp4",
+        "is_continuous_source": true
+      },
+      "verification_hashes": [
+        {
+          "t": 1.0,
+          "dhash": "3775a5d549dd1f1f"
+        },
+        {
+          "t": 5.0,
+          "dhash": "2f65637577634137"
+        },
+        {
+          "t": 5.3,
+          "dhash": "2f65677567232137"
+        },
+        {
+          "t": 10.6,
+          "dhash": "1717131bb3635913"
+        },
+        {
+          "t": 17.7,
+          "dhash": "2f37353153733327"
+        },
+        {
+          "t": 24.8,
+          "dhash": "276f072f17279707"
+        },
+        {
+          "t": 30.1,
+          "dhash": "0b1d0d074b59190b"
+        },
+        {
+          "t": 30.4,
+          "dhash": "071736070e590d0b"
+        }
+      ]
+    }
+  ]
+}

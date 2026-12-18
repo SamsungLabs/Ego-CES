@@ -1,0 +1,42 @@
+Clip extent: [{{CLIP_START}}s, {{CLIP_END}}s] (duration {{DURATION}}s, num_frames={{NUM_FRAMES}}).
+
+Here are the labelled source segments from this clip. Treat them as evidence, NOT as a
+complete partition — there may be long unlabelled stretches you must cover explicitly
+(index | label | time range):
+
+{{SOURCE_SEGMENTS}}
+
+Generate 5–8 criteria for this clip — use as FEW as needed for maximum axis spread, not
+the maximum allowed. Each criterion should target a different semantic family when the
+video supports it. Do not cluster multiple criteria on the same family.
+
+For EACH criterion follow this order:
+STEP 1 — query: a concise, descriptive noun phrase for the axis of variation.
+STEP 2 — granularity_reference: write the rule BEFORE looking at this video's labels for
+  examples. Generic stereotypical illustrations only. Null only if the query alone is
+  unambiguous.
+STEP 3 — segments: a COMPLETE partition of the clip extent above.
+  - Cover every second from clip_start_second to clip_end_second exactly once.
+  - For presence/absence criteria, emit explicit absent chunks for every gap and at the
+    head/tail of the clip.
+  - Merge adjacent source segments sharing your rule's value. Adjacent chunks must differ.
+  - Zero-length or very short (< ~2 s) chunks ONLY for genuinely instantaneous transitions.
+
+Self-check per criterion:
+  - Reference contains no words or phrases copied from the segment labels above.
+  - Partition covers the full clip extent with no gaps or overlaps; every boundary is
+    justified by the reference applied to this video.
+
+Self-check for the full set:
+  - No two criteria share a semantic family unless genuinely distinct splits.
+  - The set spans location, subject, object, activity, environment where this clip allows,
+    plus any extra insightful axis, without redundancy.
+
+Do not emit chunks shorter than 5 s UNLESS (a) the rule genuinely changes that fast, or
+(b) it is a zero-length/short boundary marking an instantaneous transition. Otherwise
+merge into a neighbour.
+
+The following queries have already been generated for other videos in this dataset. Do NOT
+repeat them or emit close paraphrases. Prefer axis families and stakeholder perspectives
+not yet represented:
+{{ALREADY_SEEN_QUERIES}}
